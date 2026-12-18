@@ -1,0 +1,743 @@
+﻿coder,id,field,quotation,page
+third_coder,REC_0011,P3,How can the HEI ensure accessibility factors are considered?,14
+third_coder,REC_0011,P4,"It is suggested that this audit is undertaken by the HEI's governing body following extensive consultation with all academic, administrative and IT departments as well as with students.",14
+third_coder,REC_0011,P8,It is therefore essential to critically analyse the results it provides and compare them with other sources of information.,11
+third_coder,REC_0011,M3,It is suggested that this audit is undertaken by the HEI's governing body,14
+third_coder,REC_0011,M7,This review may lead to replacing exams or other assessments with in-person assessments or altering the types of questions or exam formats that are used.,13
+third_coder,REC_0011,M8,Existing programmes/courses can be updated to incorporate teaching of: AI literacy,13
+third_coder,REC_0011,M10,Monitor performance and equity How effective is the AI technology in meeting the need that was identified?,14
+third_coder,REC_0011,R2,"teaching and research/development on AI has also not been evenly spread around the world, with some regions far less likely to have been able to develop knowledge or resources on this topic.",11
+third_coder,REC_0011,R3,"This example highlights wider issues relating to what data is being collected, by whom, and how it is applied in AI.",11
+third_coder,REC_0011,R4,"ChatGPT is not currently regulated, a concern addressed by the UNESCO Recommendation on the Ethics of AI",11
+third_coder,REC_0011,R6,HEIs and educators have sounded alarm bells about the increased risk of plagiarism and cheating if students use ChatGPT to prepare or write essays and exams.,11
+third_coder,REC_0011,actor,It is suggested that this audit is undertaken by the HEI's governing body,14
+third_coder,REC_0011,process,Stages of an AI audit in higher education 1. Understand 2. Decide 3. Monitor,14
+third_coder,REC_0013,P1,"HEIs should be leading the way in ensuring that AI works for humans, holding people’s goals and values at its core",10
+third_coder,REC_0013,P2,"Users should be able to clearly identify whether they are interacting with a human or an AI system (e.g. chatbot), and always have the option to request human intervention.",74
+third_coder,REC_0013,P3,Ensure equal access for all to AI tools used at the HEI,77
+third_coder,REC_0013,P4,The final implementation of the chatbot and integration with the web services of the HEI should be the responsibility of the IT Office of the HEI.,75
+third_coder,REC_0013,P5,HEIs must have a data governance strategy,65
+third_coder,REC_0013,P6,"The education sector must take responsibility for promoting the development of age appropriate, pedagogically consonant and culturally and socially appropriate content materials.",67
+third_coder,REC_0013,P7,Assessment practices in higher education do need to be rethought,28
+third_coder,REC_0013,P8,"Promote information literacy skills, critical thinking and related competencies",63
+third_coder,REC_0013,P9,examine ways to promote Indigenous and endangered languages which may be negatively impacted by automated translation and voice assistants,63
+third_coder,REC_0013,P11,"What would be the criteria for selecting AI technology? For example, desired balance between open source and commercial AI tools",71
+third_coder,REC_0013,M1,includes a series of values and principles to be respected by all actors,61
+third_coder,REC_0013,M3,HEIs may consider creating a standing committee or working group with AI Champions and/or a representative range of institutional stakeholders,70
+third_coder,REC_0013,M4,Ensure that students or staff can clearly identify whether they are interacting with a human or an AI system (e.g. chatbot),63
+third_coder,REC_0013,M5,have strategies to ensure compliance with local laws as well as who can access the data.,65
+third_coder,REC_0013,M6,"Introduce an ethical impact assessment to identify and assess AI systems’ benefits, concerns, and risks and introduce appropriate risk prevention, mitigation, and monitoring measures",62
+third_coder,REC_0013,M7,Assessment practices in higher education do need to be rethought,28
+third_coder,REC_0013,M8,it is crucial to provide training to all internal colleagues on AI ethics.,69
+third_coder,REC_0013,M9,Who should have the authorization to choose new tools?,71
+third_coder,REC_0013,M10,which could be reviewed after one year to assess its impact,70
+third_coder,REC_0013,M12,investment in AI should favour methods that are data/energy/ resource efficient,62
+third_coder,REC_0013,R1,overcoming fears or cynicism around AI that may stem from a lack of understanding of AI applications in higher education,69
+third_coder,REC_0013,R2,concerns around the ethics of AI as it relates to commercialization also extend to equitable access to advances in AI technologies,67
+third_coder,REC_0013,R3,The concentration of personal data can create risks to privacy and security,65
+third_coder,REC_0013,R4,the popularization of generative AI in 2023 has to date spread faster than most HEIs have been able to adapt their governance structures.,31
+third_coder,REC_0013,R6,may increase the risk of plagiarism and cheating by students,64
+third_coder,REC_0013,R8,there was no legal basis for the collection and storage of personal data used to train ChatGPT,65
+third_coder,REC_0013,R9,One conservative estimate is that ChatGPT training is equivalent to the monthly power supply of a small city,58
+third_coder,REC_0013,R10,"despite accurate data translation capabilities, the interpretation and understanding of culture-specific information often rely on U.S.-centred viewpoints",57
+third_coder,REC_0013,actor,The final implementation of the chatbot and integration with the web services of the HEI should be the responsibility of the IT Office of the HEI.,75
+third_coder,REC_0013,process,"Define (understand the current situation), Implement (decide which AI tools to use and how to use them), and Monitor (evaluate performance and impact on equity)",70
+third_coder,REC_0033,P1,"Teachers are and remain central. They are the ones who can interpret analytics, curate prompts, integrate tools into daily activities and model behaviour so that students learn with the technology rather than merely from it.",51
+third_coder,REC_0033,P2,"Require AI system developers to provide ""model cards"" detailing performance metrics across gender and other demographic subgroups, enhancing transparency and accountability.",33
+third_coder,REC_0033,P3,Equity considerations must therefore be embedded from the design stage of any AI-based learning intervention.,52
+third_coder,REC_0033,P4,"Educators, with training, should therefore be empowered with adequate resources to monitor not only immediate attainment but also learners’ capacity to apply knowledge in novel settings.",52
+third_coder,REC_0033,P5,Families who distrust the technology – or who simply wish to keep their children’s digital footprint minimal – need a practicable right to opt out without suffering from academic penalties,54
+third_coder,REC_0033,P6,Precaution aligns experimentation with the duty of care owed to compulsory-age learners.,52
+third_coder,REC_0033,P7,"traditional recall-focused examinations lose validity. In response, many systems are trialling performance tasks, digital portfolios and data-rich continuous assessments",11
+third_coder,REC_0033,P8,"the capacity to decide what should be delegated to AI, how to verify its reliability and when to reclaim full human control. Embedding this meta-writing literacy across the curriculum",45
+third_coder,REC_0033,P9,the same underlying models or prompt libraries may reach millions of learners across contexts with very different moral and civic expectations.,53
+third_coder,REC_0033,P10,Democracies depend on citizens capable of negotiating between personal preferences and collective goods.,53
+third_coder,REC_0033,P11,"interoperability and coordination across the digital education ecosystem are critical; without them, the current fragmentation of digital and AI tools risks increasing rather than reducing teacher workload",26
+third_coder,REC_0033,M1,there are several general principles that should be carefully considered by educators and policymakers when implementing AI within educational systems,51
+third_coder,REC_0033,M2,Ensuring compliance with GDPR and maintaining parents’ meaningful right to opt out are therefore essential.,12
+third_coder,REC_0033,M3,"a network of “AI in Education” mentors, expert teachers or digital animators, could receive advanced training and a stipend to act as resource persons for clusters of schools",64
+third_coder,REC_0033,M5,urging governments to legislate “privacy by default” architectures alongside strong dataminimisation and deletion protocols,54
+third_coder,REC_0033,M6,"A practical expression of precaution is a staged roll-out, which could help identify the effectiveness of different AI tools and adoption strategies",52
+third_coder,REC_0033,M7,The strengthening and continued practice of oral assessments and examinations may be an appropriate response to the growing concerns that other that traditional forms of written assessment are ill-equipped to withstand AI disruption.,16
+third_coder,REC_0033,M8,budgets for professional development should rise in tandem with AI expenditure rather than be sacrificed as a result of it,51
+third_coder,REC_0033,M9,countries centralise procurement to negotiate licences or partnerships with providers at scale,65
+third_coder,REC_0033,M10,"Rigorous governance of AI tools, such as transparency in the design and implementation process, periodic bias audits and outcome monitoring are essential throughout the lifecycle",22
+third_coder,REC_0033,R1,Over-reliance may deskill the profession and reduce critical scrutiny of machine-generated outputs.,12
+third_coder,REC_0033,R2,unequal access to digital tools and paid features may deepen existing socioeconomic divides.,52
+third_coder,REC_0033,R3,"Generative AI systems may process sensitive personal data, raising significant privacy concerns.",12
+third_coder,REC_0033,R4,"Most systems remain black boxes protected by trade secrecy. Education ministries lack visibility into the training data, optimisation targets or update cycles",53
+third_coder,REC_0033,R5,AI tools such as ChatGPT can degrade student learning outcomes in absence of appropriate safeguards,23
+third_coder,REC_0033,R6,many assessment and examination practices are vulnerable to cheating or inappropriate AI use,16
+third_coder,REC_0033,R7,"over-reliance on AI mentors may displace richer human relationships, leaving students without the nuanced emotional feedback and sustained encouragement that in-person mentors provide.",30
+third_coder,REC_0033,R8,"Yet compliance costs are steep, and many lack the auditing capacity the regulation prescribes.",53
+third_coder,REC_0033,R10,"output is only as equitable as the corpora on which they have been trained, for example, mathematics textbooks dominating Englishlanguage training data have been found to embed narratives that marginalise or disengage minority students",53
+third_coder,REC_0033,R11,"A generation habituated to bespoke optimisation afforded by AI systems, whereby input received perfectly aligns with their interests and needs, may struggle to honour the principles and requirements of social cohesion.",53
+third_coder,REC_0033,actor,"Educators, with training, should therefore be empowered with adequate resources to monitor not only immediate attainment but also learners’ capacity to apply knowledge in novel settings.",52
+third_coder,REC_0033,process,independent effectiveness reviews could be mandated before the renewal of licenses,52
+third_coder,REC_0049,P1,GenAI cannot replace teachers’ holistic and contextual observation and interpretation of pupils’ performance.,7
+third_coder,REC_0049,P2,School communities are appropriately informed when generative AI tools are used in ways that affect them.,8
+third_coder,REC_0049,P3,the school ensure that all users have equal access to genAI tools.,9
+third_coder,REC_0049,P4,Users retain decision-making control and remain accountable for decisions supported by generative AI tools.,9
+third_coder,REC_0049,P5,generative AI tools shall not be provided with personal data of pupils or staff unless explicitly authorised for educational purposes by the school director (as Data Controller).,10
+third_coder,REC_0049,P6,Generative AI tools are implemented and used in ways that do not harm the well-being and safety of any school community member,8
+third_coder,REC_0049,P7,"tasks designed for pupils, including assessments, outline how generative AI tools should or should not be used by pupils and allow for a clear and unbiased evaluation of pupil ability.",7
+third_coder,REC_0049,P8,It is fundamental to pay close attention to the output proposed by the genAI and check the data’s veracity.,9
+third_coder,REC_0049,P10,members of school communities impacted by generative AI tools are actively informed about and have opportunities to question the use or outputs of the tools,9
+third_coder,REC_0049,P11,"developing ‘open source’ genAI models, with publicly accessible and reusable training data and code is crucial",4
+third_coder,REC_0049,M1,six interconnected principles and related statements outlined in this document,6
+third_coder,REC_0049,M2,"fully complying with the General Data Protection Regulation (GDPR), the EU AI Act18, and the rules of the European Schools.",10
+third_coder,REC_0049,M3,"under the supervision of the Directors and Data Protection Officers, with the support of the Digital Learning Coordinators",9
+third_coder,REC_0049,M4,School communities are appropriately informed when generative AI tools are used in ways that affect them.,8
+third_coder,REC_0049,M5,generative AI tools shall not be provided with personal data of pupils or staff unless explicitly authorised for educational purposes by the school director (as Data Controller).,10
+third_coder,REC_0049,M6,"conducting data protection impact assessments (DPIAs) before deploying new genAI tools, establishing clear protocols for data breach reporting",10
+third_coder,REC_0049,M7,"tasks designed for pupils, including assessments, outline how generative AI tools should or should not be used by pupils",7
+third_coder,REC_0049,M8,Educators are supported and trained in building AI literacy,7
+third_coder,REC_0049,M10,The impact of generative AI tools on school communities is actively and regularly monitored under the supervision of the Directors and Data Protection Officers,9
+third_coder,REC_0049,M12,Generative AI tools are chosen and utilised in ways that aim to minimise their environmental impact,8
+third_coder,REC_0049,R1,"poorly designed, misused, or misunderstood generative AI tools can cause harm and undermine the agency of both educators and learners.",5
+third_coder,REC_0049,R3,"Staff and pupils take appropriate care when entering information into generative AI tools, which may compromise any individual’s data privacy.",11
+third_coder,REC_0049,R4,European schools do not yet have the necessary tools or legal provisions to enable them to use generative AI.,4
+third_coder,REC_0049,R5,"rather than remove the effort required for learning, for example, by providing shortcuts and giving a false sense of mastery.",7
+third_coder,REC_0049,actor,generative AI tools shall not be provided with personal data of pupils or staff unless explicitly authorised for educational purposes by the school director (as Data Controller).,10
+third_coder,REC_0049,process,Generative AI tools are tested before they are used to assess that they reliably operate in accordance with their intended purpose.,9
+third_coder,REC_0049,remedy,"Users know who to contact if they find, for example, that the system is not working correctly, is discriminatory or biased, and how to lodge a complaint.",9
+third_coder,REC_0075,P1,"Official education frameworks and AI governance policies should formally state that AI systems must support, not substitute, core teacher responsibilities",27
+third_coder,REC_0075,P2,"Education policymakers should enforce clear ethical standards and transparency in AI technologies deployed in schools, ensuring that teachers fully understand AI decision-making processes and implications.",28
+third_coder,REC_0075,P3,"policies must bridge the digital divide by investing in technological infrastructure, tailored digital literacy programmes, and equitable resource distribution across the globe",29
+third_coder,REC_0075,P4,The evaluations should hold designers and developers of AI in education to account for ensuring AI tools used in education are of a human-centric nature,28
+third_coder,REC_0075,P6,"unintended consequences, including effects on well-being and autonomy.",28
+third_coder,REC_0075,P8,"These frameworks encourage teachers to critically analyse AI-generated outputs and insights, applying their judgment and pedagogical expertise to interpret and use such information responsibly.",7
+third_coder,REC_0075,P9,"leaving little room for a rich plurality of cultural expressions, varied pedagogical traditions, and individualised approaches to teaching.",21
+third_coder,REC_0075,M1,"Policies must include robust ethical standards addressing sustainability, privacy, data protection, and fairness of AI technologies used in education.",28
+third_coder,REC_0075,M6,"AI systems and policies must undergo rigorous, independent, and scaled evaluations to detect and mitigate biases related to gender, ethnicity, socioeconomic status, language background, disability, and other factors.",28
+third_coder,REC_0075,M7,"AI should not automate poor practices of education, but encourage innovative pedagogies, emphasising human-centred approaches.",28
+third_coder,REC_0075,M8,"Educational institutions must provide structured training programmes, co-creation and dialogue opportunities, embedding AI competencies into both initial teacher education and continuous professional development.",27
+third_coder,REC_0075,M10,there should be system-wide monitoring and oversight of the AI tools made available to teachers in schools.,28
+third_coder,REC_0075,M12,"The resource-intensive nature of AI development raises critical environmental concerns, which can lead to excessive, purposeless consumption of natural resources.",28
+third_coder,REC_0075,R1,"apprehension is growing that teachers could face de-professionalisation, with their role diminishing as their responsibilities are gradually outsourced to AI.",19
+third_coder,REC_0075,R2,Such decisions risk exacerbating existing inequalities in education systems,22
+third_coder,REC_0075,R3,"teacher unions worry that while data could increase teachers’ performance, the same data could be used in a punitive manner for job performance surveillance.",19
+third_coder,REC_0075,R4,"those with high confidence in AI technologies tend to rely more extensively on automated outputs, thereby reducing opportunities for critical reflection",20
+third_coder,REC_0075,R5,not all AI tools introduced into schools are grounded in learning sciences or supported by robust evidence of educational impact.,18
+third_coder,REC_0075,R7,"There are significant concerns about teachers facing burnout, digital fatigue, and insufficient incentives for professional learning",9
+third_coder,REC_0075,R9,"The financial costs of deploying AI, such licensing fees for premium versions of LLMs, the need for scalable computing resources, and the broader environmental costs of AI, stretch education budgets",23
+third_coder,REC_0075,R10,"The integration of AI into education could also standardise teaching and learning experiences, leading to a homogenised and monochromatic education landscape.",21
+third_coder,REC_0075,actor,Policymakers should facilitate the establishment and funding of teacher-led professional networks and communities of practice dedicated to AI integration in education.,27
+third_coder,REC_0081,P2,"This includes AI transparency in all academic work, including statements about and citation of AI-influenced academic work.",4
+third_coder,REC_0081,P4,academic leaders are responsible for aligning AI initiatives with educational outcomes and accreditation requirements,2
+third_coder,REC_0081,P8,This involves fact-checking and verification of the credibility of AI sources,6
+third_coder,REC_0081,M1,"ALTL also demands a commitment to ethical usage, ensuring that AI tools are applied transparently and responsibly, with an awareness of their societal impacts.",3
+third_coder,REC_0081,M3,"Their leadership is vital in setting academic policies related to AI, securing funding for AI initiatives, and promoting an AI-inclusive culture within their faculties.",2
+third_coder,REC_0081,M4,"This includes AI transparency in all academic work, including statements about and citation of AI-influenced academic work.",4
+third_coder,REC_0081,M7,"faculty should develop deliberate AI-informed assignments and assessment strategies, create personal and course-specific AI policies",4
+third_coder,REC_0081,M8,"developing comprehensive training programs, integrating AI literacy into existing curricula, establishing policies for responsible AI use, fostering continuous learning",1
+third_coder,REC_0081,M10,Continuous monitoring and evaluation of the framework's implementation will be essential.,7
+third_coder,REC_0081,R1,"Students, faculty, and staff need to understand the fundamentals of AI to able to effectively use AI tools and evaluate the outputs.",1
+third_coder,REC_0081,actor,academic leaders are responsible for aligning AI initiatives with educational outcomes and accreditation requirements,2
+third_coder,REC_0110,P2,the reviewer next needs to determine how the school will meet requirements for transparency and explainability.,14
+third_coder,REC_0110,P4,Schools using AI tools to make substantive decisions should ensure that there are internal processes in place to manage internal and external risk,18
+third_coder,REC_0110,P5,"Requirements for data minimization, de-identification, and aggregation",20
+third_coder,REC_0110,P6,the reviewer should still consider whether parental consent or ensuring that having a human be in the loop are appropriate to mitigate the risk of harm to students.,18
+third_coder,REC_0110,M2,the school will need to ensure that they are following the protections required by FERPA,11
+third_coder,REC_0110,M5,the reviewer will want to ensure that the tool takes steps to either prevent student PII from entering the training dataset or from having it be reproduced in identifiable form.,9
+third_coder,REC_0110,M6,determine which precautions are adequate to address risk: ■ human-in-the-loop ■ consent/opt out ■ prohibiting the use case,20
+third_coder,REC_0110,M8,establishing and communicating an app vetting policy needs to be complimented by regular privacy training for staff and educators who will use the tools.,13
+third_coder,REC_0110,M9,schools are likely going to request that vendors sign a data protection agreement that covers the relevant legal requirements.,19
+third_coder,REC_0110,R1,"Without clear guidelines and training, it is not clear that all educators know what constitutes student PII.",13
+third_coder,REC_0110,R3,the school may not be able to control all the information the tool collects.,9
+third_coder,REC_0110,R4,Even the tool’s designers may not be able to explain why it made the decisions it did as a result of a discrete input from a student.,9
+third_coder,REC_0110,R5,the school would need to weigh the time saved in quickly generating these decisions against the time spent looking for and correcting hallucinations,15
+third_coder,REC_0110,R7,"the unpredictable nature of the tool’s answers could lead to giving potentially dangerous advice. In one case, a generative AI chatbot was quick to give advice that was essentially advocating for an eating disorder.",18
+third_coder,REC_0110,R8,if a school does not know how laws like FERPA and state student privacy laws that protect student personally identifiable information (PII) would apply to the complexities of machine learning systems,6
+third_coder,REC_0110,actor,"To ensure that schools have adequate capacity to review edtech, state legislatures should ensure that these initiatives are funded and staffed.",19
+third_coder,REC_0110,process,Schools should understand what is unique about generative AI tools in the K–12 education privacy context and add that to an existing app vetting process,8
+third_coder,REC_0110,remedy,FERPA also requires schools to have a process in place wherein parents can request that the school amend inaccurate records.,15
+third_coder,REC_0114,P3,education leaders across the country should focus not only on privacy concerns but also on identifying and preventing discrimination.,6
+third_coder,REC_0114,P4,School officials and administrators should invest in crafting and sharing well-informed policies and procedures on the responsible use of generative AI in the classroom,34
+third_coder,REC_0114,M2,schools have been responsible for complying with civil rights laws for decades and do not have to start from scratch to address these emerging issues.,35
+third_coder,REC_0114,R1,57 percent of teachers say that they have not received substantive training on generative AI.,31
+third_coder,REC_0114,R4,Schools were caught off guard by the pace of this emerging technology’s adoption — most failed to create and share comprehensive policies and procedures.,31
+third_coder,REC_0114,R6,62 percent of teachers agreeing with the statement that “[g]enerative AI has made me more distrustful of whether my students’ work is actually theirs.”,32
+third_coder,REC_0114,R7,"Students who use generative AI for these high-stakes applications, such as getting mental health advice, are more vulnerable if the information is inaccurate.",34
+third_coder,REC_0114,actor,School officials and administrators should invest in crafting and sharing well-informed policies and procedures on the responsible use of generative AI in the classroom,34
+third_coder,REC_0135,P1,"AI tools can be used to complement and support human output and judgement, but not to replace it.",15
+third_coder,REC_0135,P2,"Transparency in the use of AI, particularly GenAI is essential in building trust. Clearly communicating about when and how GenAI can be used helps establish shared expectations.",16
+third_coder,REC_0135,P3,AI intended for classroom use must be carefully reviewed and tested in advance to detect and mitigate inherent biases.,16
+third_coder,REC_0135,P4,"teachers and schools leaders must act as the final checkpoint, systematically reviewing and validating all AI-generated outputs to ensure accuracy and reliability.",15
+third_coder,REC_0135,P5,"In the absence of clarity about the conditions of its use, all data provided should be considered public.",16
+third_coder,REC_0135,P6,It is essential to check the age restrictions and parental consent requirements with the relevant platform and be aware that this information is often subject to change.,16
+third_coder,REC_0135,P7,The instruction makes clear that any material generated by AI software will be treated in the same way as any other material that the candidate has not generated themselves.,5
+third_coder,REC_0135,P8,"Given that the accuracy of GenAI outputs cannot be guaranteed, all responses require careful verification.",15
+third_coder,REC_0135,P9,"Certain groups in society are not systematically represented by this data, which means that the content generated takes little account of their contexts and realities.",15
+third_coder,REC_0135,P10,"GenAI has accelerated the production of disinformation and misinformation by enabling content to be created more easily, more quickly and at a greater scale.",15
+third_coder,REC_0135,M1,"In parallel with this regulation, it is essential for users to adopt an ethical approach grounded in sound principles and carefully consider the ethical implications of using AI in schools.",14
+third_coder,REC_0135,M2,it is increasingly important to protect privacy through robust data protection measures and compliance with all data protection regulations.,16
+third_coder,REC_0135,M3,the State Examinations Commission (SEC) will shortly publish a consolidated document drawing together all of the existing rules and procedures on the completion of coursework which will include their guidance on the use of AI software,5
+third_coder,REC_0135,M4,a requirement for any material generated by AI software or applications to be appropriately referenced and acknowledged,5
+third_coder,REC_0135,M5,This policy should ensure that all data collected and used by AI systems is handled in a manner that respects individual privacy and complies with data protection regulations.,24
+third_coder,REC_0135,M6,"Due diligence, both prior to and during deployment, is essential to ensure outputs are accurate and reliable.",16
+third_coder,REC_0135,M7,"Since the 2023 examinations, the SEC has updated its general and subject specific documentation to include an instruction in relation to material generated by AI software",5
+third_coder,REC_0135,M8,"The Artificial Intelligence in Schools Hub offers an introductory online course, ‘AI for Schools’ that highlights key policies and considerations.",22
+third_coder,REC_0135,M10,How will we implement a structured process for ongoing monitoring and review of implementation?,24
+third_coder,REC_0135,M12,it’s prudent for educators to reflect in an environmentally conscious way on whether resources or tools that do not use AI can achieve comparable objectives.,17
+third_coder,REC_0135,R3,The information given to the system to generate content can be used to train the model or even shared with a third party.,16
+third_coder,REC_0135,R5,"Given that the accuracy of GenAI outputs cannot be guaranteed, all responses require careful verification. Despite its fluent and convincing output, GenAI can be subject to hallucinations.",15
+third_coder,REC_0135,R6,The instruction makes clear that any material generated by AI software will be treated in the same way as any other material that the candidate has not generated themselves.,5
+third_coder,REC_0135,R7,consideration must also be given to the potential negative impacts on their physical and mental health.,17
+third_coder,REC_0135,R8,Work is underway in the Department to determine the implications of the Act on the education system.,15
+third_coder,REC_0135,R9,"Every aspect of the AI life cycle consumes natural resources, including energy, water, and minerals.",17
+third_coder,REC_0135,R10,"Certain groups in society are not systematically represented by this data, which means that the content generated takes little account of their contexts and realities.",15
+third_coder,REC_0135,actor,"teachers and schools leaders must act as the final checkpoint, systematically reviewing and validating all AI-generated outputs to ensure accuracy and reliability.",15
+third_coder,REC_0135,process,"Schools should ensure that current relevant policies explicitly address ethical, legal and operational considerations related to AI. As part of the planning process, existing ratified policies should be reviewed to identify potential overlaps or conflicts.",23
+third_coder,REC_0146,P1,"This study highlights the importance of training and testing educational GenAI and that GenAI should supplement, rather than replace teachers.",24
+third_coder,REC_0146,P2,have also given permission for students to use AI tools in certain circumstances if transparently credited and referenced.,34
+third_coder,REC_0146,P3,"Great care must be taken when implementing GenAI in the education system to ensure equitable access to AI technology, address data privacy concerns, and provide teachers with adequate training",44
+third_coder,REC_0146,P4,"Education Authority (EA): Manages the practical implementation and use of AI tools in schools, ensuring compliance with the DE guidelines.",36
+third_coder,REC_0146,P6,We have committed to publish expectations for the safety of generative AI products used in education to address concerns around safeguarding and privacy.,35
+third_coder,REC_0146,P7,"AI must not compromise fairness, transparency, or the reliability of assessments.",38
+third_coder,REC_0146,P8,suggests that more work is needed to give children the knowledge needed to critically assess GenAI answers.,25
+third_coder,REC_0146,P10,Children need to learn how to discern reality from deepfakes.,32
+third_coder,REC_0146,M1,"is based on five non-statutory principles: Safety, Security and Robustness; Appropriate Transparency and 'Explainability'; Fairness; Accountability and Governance; Contestability and Redress",10
+third_coder,REC_0146,M2,"Article 6 designates AI systems used in admissions, grading, and monitoring student behaviour during tests as 'high-risk', meaning that providers and deployers of such systems must comply with the Act's stricter requirements",17
+third_coder,REC_0146,M3,Department of Education (DE): Oversees policies and strategies for the integration and regulation of AI technologies in the education sector in Northern Ireland.,36
+third_coder,REC_0146,M4,"If any sections of their work are reproduced directly from AI generated responses, those elements must be identified by the student",48
+third_coder,REC_0146,M6,We have committed to publish expectations for the safety of generative AI products used in education to address concerns around safeguarding and privacy.,35
+third_coder,REC_0146,M7,"Process-Oriented Assignments: Require students to submit drafts, outlines, annotated bibliographies, and reflective journals alongside the final product.",30
+third_coder,REC_0146,M8,"Strategies could include designing assessments that emphasise critical thinking and understanding, alongside incorporating AI literacy into the curriculum",27
+third_coder,REC_0146,M10,Education and Training Inspectorate (ETI): Evaluates the effectiveness and safety of AI applications in schools.,36
+third_coder,REC_0146,R1,"76% of teachers were not confident in advising students on the schools AI policy and ethical usage, highlighting a potential gap in preparedness.",27
+third_coder,REC_0146,R2,"the digital divide has the potential to exacerbate, not reduce, educational inequalities.",22
+third_coder,REC_0146,R3,"Some companies are 'closed access models' where the algorithm and training data is inaccessible to the public. This poses risks to security and privacy, especially for children.",26
+third_coder,REC_0146,R4,there is a risk of misalignment in the approaches taken by Westminster and devolved administrations.,15
+third_coder,REC_0146,R5,the tools they use have likely not been trained on verified information specifically designed to deliver the curriculum.,25
+third_coder,REC_0146,R6,"The possibility of undetectable plagiarism raises serious concerns about the effectiveness of current assessment methods, in particular, for unsupervised coursework and online examinations.",27
+third_coder,REC_0146,R8,"Schools could be required to keep logs about the AI systems they use, including the period of each use, the reference database, the input data, and the output",17
+third_coder,REC_0146,actor,Department of Education (DE): Oversees policies and strategies for the integration and regulation of AI technologies in the education sector in Northern Ireland.,36
+third_coder,REC_0146,process,"Where teachers have doubts about the authenticity of student work submitted for assessment, they must investigate and take appropriate action.",48
+third_coder,REC_0160,P2,allowing hybrid submissions in which the contribution of Generative Artificial Intelligence is fully acknowledged and is in keeping with institutional policies and guidelines,4
+third_coder,REC_0160,P3,Simple and fair arrangements for students to access the Generative Artificial Intelligence tools they need to complete their submissions.,7
+third_coder,REC_0160,P4,responsibility for the integrity of the submission lies with the student,7
+third_coder,REC_0160,P6,Managing academic integrity,7
+third_coder,REC_0160,P7,some or all the assessments that currently contribute to the evidence base may no longer be confidently ascribed to an individual student,1
+third_coder,REC_0160,P8,how to critique the credibility and accuracy of their output,7
+third_coder,REC_0160,M3,"providers to require their programme and module teams to review and, where necessary, reimagine assessment strategies",2
+third_coder,REC_0160,M4,Do your arrangements for students submitting assessed work include a declaration of authenticity that considers the responsible use of artificial intelligence tools?,8
+third_coder,REC_0160,M7,"Some will choose to focus on forms of assessment that cannot currently be influenced by Generative Artificial Intelligence software, while others will transition to assessments that permit the use",2
+third_coder,REC_0160,M8,A digital literacy strategy - aims of which are clearly understood by staff and students,7
+third_coder,REC_0160,R1,students will enter tertiary education with considerable prior experience of these tools without necessarily having the background to use them responsibly,2
+third_coder,REC_0160,R2,no advantage can be accrued by students who can access more advanced Generative Artificial Intelligence tools from behind a paywall,7
+third_coder,REC_0160,R6,"outputs of this software, despite its limitations, cannot reliably be detected",1
+third_coder,REC_0160,actor,responsibility for the integrity of the submission lies with the student,7
+third_coder,REC_0160,process,they may be referred to their provider’s academic misconduct procedures,7
+third_coder,REC_0163,P2,"Where students are expected to use AI tools, ensure there is clarity on how and why they used such, with an appropriate declaration on any submitted assignments.",18
+third_coder,REC_0163,P4,they are responsible for correctly referencing and acknowledging sources and resources used in their work,18
+third_coder,REC_0163,P5,"It is important not to input personal, private, sensitive, or copyrighted materials (including student work) into such tools",17
+third_coder,REC_0163,P6,"Develop an institutional ethos and culture which emphasises integrity, honesty, trust, and respect, rather than let the conversations be dominated by suspicion, surveillance, and distrust.",11
+third_coder,REC_0163,P7,reducing the potential for repeated misconduct and protecting the reputation of qualifications,21
+third_coder,REC_0163,P8,"Clearly, a critical digital literacy which addresses the development and deployment of AI is essential for all of us.",16
+third_coder,REC_0163,M1,"emphasise values such as integrity, trust, and truthfulness as being at the heart of learning, knowledge discovery and creativity",11
+third_coder,REC_0163,M3,Programme leaders should work with colleagues to plan and undertake a comprehensive review of assessment,11
+third_coder,REC_0163,M4,"Where students are expected to use AI tools, ensure there is clarity on how and why they used such, with an appropriate declaration on any submitted assignments.",18
+third_coder,REC_0163,M5,"It is important not to input personal, private, sensitive, or copyrighted materials (including student work) into such tools",17
+third_coder,REC_0163,M7,"Are based on, or partially include, an oral component in which the students are asked to answer questions around the topic",20
+third_coder,REC_0163,M8,"Ensure that there is up-to-date and regular training for all staff and students on academic integrity, AI, and assessment",11
+third_coder,REC_0163,R2,"as well as the potential inequality of differential access (e.g., on the basis of cost)",17
+third_coder,REC_0163,R3,"there may be serious data protection, privacy, and intellectual property concerns in the use of any such tool",19
+third_coder,REC_0163,R4,the lack of transparency on the information that has been used to,16
+third_coder,REC_0163,R5,if they are used to bypass rather than support thinking,17
+third_coder,REC_0163,R6,they run the risk of increasing intentional and unintentional misconduct,16
+third_coder,REC_0163,R8,"they may well contribute to the dissemination of misinformation, false accusations, libel, breach of copyright",16
+third_coder,REC_0163,R9,"concerns about ethical (and environmental/energy use) aspects in how such tools are developed, trained, and deployed",16
+third_coder,REC_0163,actor,"If you intend for students to use GenAI or AI-supported tools in any assignment, make this clear.",18
+third_coder,REC_0163,process,"Update, and regularly refresh, policies on academic integrity, including the use of GenAI, and assessment",11
+third_coder,REC_0171,P2,Content generated by AI that has not been altered by humans in any way should be clearly labelled as such so that users are aware of its origin,s2
+third_coder,REC_0171,P4,it is the responsibility of the education provider to assess this in connection with the procurement of AI applications.,s2
+third_coder,REC_0171,P5,"In education, it is preferable to use AI applications that do not use entered data in the service provider’s own product development.",s2
+third_coder,REC_0171,P8,should be clearly labelled as such so that users are aware of its origin,s2
+third_coder,REC_0171,M2,The Copyright Act (including the provisions concerning education) also applies to the educational use of AI applications.,s1
+third_coder,REC_0171,M4,Content generated by AI that has not been altered by humans in any way should be clearly labelled as such,s2
+third_coder,REC_0171,M5,"Some applications offer the option of preventing the use of entered data as training data, in which case it is important to do so before deployment.",s2
+third_coder,REC_0171,M8,"to provide instructions to staff and organise continuing education or induction, where necessary",s2
+third_coder,REC_0171,M9,"When procuring AI applications, the education provider should review the terms of use of the service",s2
+third_coder,REC_0171,actor,"to provide instructions to staff and organise continuing education or induction, where necessary",s2
+third_coder,REC_0171,process,it is the responsibility of the education provider to assess this in connection with the procurement of AI applications.,s2
+third_coder,REC_0245,P1,"Teachers, learners, and others need to retain their agency to decide what patterns mean and to choose courses of action.",11
+third_coder,REC_0245,P2,"we need policies that require transparency about the AI models that are embedded in educational systems, as well as models that are inspectable, explainable, and overridable.",60
+third_coder,REC_0245,P3,The Department holds that biases in AI algorithms must be addressed when they introduce or sustain unjust discriminatory practices in education.,12
+third_coder,REC_0245,P4,reinforcing the responsibility of teachers to exercise judgement and control over the use of AI in education.,58
+third_coder,REC_0245,P5,"AI’s dependence on data requires renewed and strengthened attention to data privacy, security, and governance",12
+third_coder,REC_0245,P6,we have an obligation to keep students out of harm’s way and safeguard their learning experiences.,14
+third_coder,REC_0245,P8,"to know how to analyze AI-generated lesson plans for flaws, and to avoid the human tendency to overly trust AI systems and underapply human judgement.",57
+third_coder,REC_0245,P10,"Society needs an education-focused AI policy that protects civil rights and promotes democratic values in the building, deployment, and governance of automated systems",11
+third_coder,REC_0245,M1,AI systems and tools must respect data privacy and security. Humans must be in the loop.,13
+third_coder,REC_0245,M2,"they must consider whether the information about students shared with or stored in an AI-enabled system is subject to federal or state privacy laws, such as FERPA.",37
+third_coder,REC_0245,M3,"can play a key role in informing and involving educators through its reports, events, outreach, and in a future NETP.",63
+third_coder,REC_0245,M4,we need policies that require transparency about the AI models that are embedded in educational systems,60
+third_coder,REC_0245,M5,These limits should put the burden on platforms to minimize how much information they collect,11
+third_coder,REC_0245,M6,"must be interrogated for evidence of unfair discriminatory bias—and not only when systems are designed, but also later, as systems become widely used.",12
+third_coder,REC_0245,M8,We anticipate teachers will need training and support to understand how and when they will need to exercise human judgement.,36
+third_coder,REC_0245,M9,we need to insist that AI-enhanced edtech rises to meet ESEA standards as well.,13
+third_coder,REC_0245,M10,"must be interrogated for evidence of unfair discriminatory bias—and not only when systems are designed, but also later, as systems become widely used.",12
+third_coder,REC_0245,R1,"Some teachers worry that they may be replaced—to the contrary, the Department firmly rejects the idea that AI could replace teachers.",7
+third_coder,REC_0245,R2,achievement gaps could widen,7
+third_coder,REC_0245,R3,Achieving trustworthy AI that makes teachers’ jobs better will be nearly impossible if teachers experience increased surveillance.,36
+third_coder,REC_0245,R4,"Some uses of AI may be infrastructural and invisible, which creates concerns about transparency and trust.",7
+third_coder,REC_0245,R5,Promised increases in student learning may not be backed by efficacy research.,61
+third_coder,REC_0245,R6,represent others’ work as their own,6
+third_coder,REC_0245,R7,"Some teachers worry that they may be replaced—to the contrary, the Department firmly rejects the idea that AI could replace teachers.",7
+third_coder,REC_0245,R8,the educational application of these models may not be aligned with the educational institution’s efforts to comply with federal student privacy laws,12
+third_coder,REC_0245,actor,reinforcing the responsibility of teachers to exercise judgement and control over the use of AI in education.,58
+third_coder,REC_0245,process,carrying out pilot evaluations of proposed new instructional tools,62
+third_coder,REC_0245,remedy,provide a recourse to humans when problems arise.,14
+third_coder,REC_0250,P1,"AI platforms should augment, not replace, faculty and administrative expertise in leading operations, providing instruction, and scaffolding student supports.",8
+third_coder,REC_0250,P2,"institutions’ AI policies should emphasize transparency, accuracy, privacy, and ethical considerations at each stage of the AI platform",9
+third_coder,REC_0250,P3,"ensuring that students and staff have equitable access to internet connectivity, digital devices, and AI platforms that can help enhance their learning and career opportunities.",13
+third_coder,REC_0250,P4,"Institutions should test AI products and services to ensure they are safe, equitable, mitigate the risk of algorithmic discrimination, and protect student privacy.",15
+third_coder,REC_0250,P5,"institutions should implement stringent data governance frameworks and ensure transparency in how student data is collected, stored, and used.",18
+third_coder,REC_0250,P6,"Their use should be accompanied by professional oversight to ensure appropriate interventions and mitigate risks such as privacy violations, biases, and safety concerns.",36
+third_coder,REC_0250,P8,"AI literacy involves the knowledge and skills to understand, use, and evaluate AI systems critically, promoting safety and ethics in communities.",13
+third_coder,REC_0250,P9,AI systems should be designed with cultural sensitivity to respect Indigenous worldviews and avoid biases.,37
+third_coder,REC_0250,P10,Existing laws (including civil rights laws) are paramount and apply to situations where any variation of arti9icial intelligence leads to any discrimination,15
+third_coder,REC_0250,P11,"system interoperability, data portability, and secure data sharing practices are key components in the successful application of AI in educational settings.",39
+third_coder,REC_0250,M1,"institutions’ AI policies should emphasize transparency, accuracy, privacy, and ethical considerations at each stage of the AI platform",9
+third_coder,REC_0250,M2,robust privacy safeguards to prevent misuse and ensure compliance with federal laws such as the Family Educational Rights and Privacy Act (FERPA),17
+third_coder,REC_0250,M3,"This can be accomplished through an appropriate of9ice (such as a center for academic innovation, libraries division, or academic technology of9ice) that conducts a needs assessment and develops a comprehensive faculty development plan for AI in teaching and learning.",13
+third_coder,REC_0250,M5,"institutions should implement stringent data governance frameworks and ensure transparency in how student data is collected, stored, and used.",18
+third_coder,REC_0250,M6,"Institutions should test AI products and services to ensure they are safe, equitable, mitigate the risk of algorithmic discrimination, and protect student privacy.",15
+third_coder,REC_0250,M7,"institutions should prepare to reshape instruction to focus on those competencies that are essential for navigating the changing world of work, such as critical thinking, creativity, communication, and collaboration.",23
+third_coder,REC_0250,M8,Institutions should provide support for general and discipline-speci9ic professional development for faculty and staff that addresses the use of AI tools in teaching and learning.,13
+third_coder,REC_0250,M9,"The memorandum emphasizes strong contractual terms to protect data, ensure safe AI use, and manage its impact on public decision-making. We recommend similar considerations for institution leaders",10
+third_coder,REC_0250,M10,"These procedures should include rigorous evaluation methods, stakeholder feedback, and ongoing monitoring to ensure AI solutions align with ethical standards, civil rights and privacy obligations, and educational goals.",15
+third_coder,REC_0250,M12,"It is important to note that training, updating, and leveraging AI models can be energy resource intensive. Institutions should monitor this activity and align their efforts with their broader goals of reducing environmental impacts.",12
+third_coder,REC_0250,R1,Students will undoubtedly enter postsecondary education with vastly different levels of AI literacy.,13
+third_coder,REC_0250,R2,The Department notes there are wide disparities between institutions in terms of access to the infrastructure needed to safely and effectively leverage AI.,12
+third_coder,REC_0250,R3,One major area of concern is the potential for AI systems to inadvertently infringe on student privacy through the monitoring and analysis of academic data.,17
+third_coder,REC_0250,R4,Both of these examples demonstrate how a lack of transparency can erode trust among stakeholders and undermine the institution’s commitment to fairness and inclusivity.,10
+third_coder,REC_0250,R5,"These studies themselves do not tell you how well the model will perform when deployed in complex or changing environments, and they cannot be used to determine causal impacts of an AI model on student learning.",20
+third_coder,REC_0250,R6,who has responsibility for recognizing weaknesses and biases in AI-based detectors that could lead to disciplining students unfairly or unequally?,16
+third_coder,REC_0250,R9,"It is important to note that training, updating, and leveraging AI models can be energy resource intensive.",12
+third_coder,REC_0250,actor,"This can be accomplished through an appropriate of9ice (such as a center for academic innovation, libraries division, or academic technology of9ice) that conducts a needs assessment and develops a comprehensive faculty development plan for AI in teaching and learning.",13
+third_coder,REC_0250,process,"These procedures should include rigorous evaluation methods, stakeholder feedback, and ongoing monitoring to ensure AI solutions align with ethical standards, civil rights and privacy obligations, and educational goals.",15
+third_coder,REC_0250,remedy,the right to 9ile a written complaint with the Student Privacy Policy Of9ice in the U.S. Department of Education regarding an alleged violation of FERPA,18
+third_coder,REC_0277,P1,"Use AI to enhance, not replace, human judgment and interaction.",3
+third_coder,REC_0277,P2,Promote transparency about when and how AI is being used.,3
+third_coder,REC_0277,P3,AI must not be implemented in a way that denies disabled students equal access to education opportunities.,5
+third_coder,REC_0277,P4,Responsibilities and consequences for misuse of AI,8
+third_coder,REC_0277,P5,"Never input PII, such as social security numbers, home addresses, health information, academic information, employee performance, or other sensitive data into AI systems.",5
+third_coder,REC_0277,P6,Evaluate age requirements for utilization to ensure alignment with implementation.,10
+third_coder,REC_0277,P7,"they should not rely on AI for tasks that are meant to assess their individual understanding, such as exams.",12
+third_coder,REC_0277,P8,"Educators should help students understand the strengths and limitations of AI, encouraging them to think critically about the information and recommendations provided by AI systems.",13
+third_coder,REC_0277,M1,"Educators, administrators, and students must: • Ensure AI applications are used in a supportive, not high-stakes manner.",3
+third_coder,REC_0277,M2,Schools must ensure that their digital content and technologies are accessible to students with disabilities.,5
+third_coder,REC_0277,M3,"Forming a review committee with diverse expertise and backgrounds, including student, parent, and educator voice.",9
+third_coder,REC_0277,M4,Clearly identify AI-generated content in student submissions.,14
+third_coder,REC_0277,M5,Utilize anonymized or aggregated data (utilizing a locally determined n size) whenever possible so specific students and staff cannot be identified.,5
+third_coder,REC_0277,M6,Has the district defined when AI tools and applications should be used and not used? 2. What safeguards has the district implemented to ensure AI is not used in a high-stakes manner?,4
+third_coder,REC_0277,M7,"Define specific assignments where AI tools can be used (e.g., research projects).",12
+third_coder,REC_0277,M8,Ongoing professional development is essential for effective AI integration.,11
+third_coder,REC_0277,M9,"Districts and schools should establish formal agreements with AI vendors to protect the school district, staff, and students",9
+third_coder,REC_0277,M10,Regular audits and compliance checks can help ensure that vendors adhere to these agreements,9
+third_coder,REC_0277,R3,"AI systems can process vast amounts of data, and it is essential to ensure that this data does not include sensitive personal information.",5
+third_coder,REC_0277,R6,"Clearly state when students must rely on their own knowledge (e.g., during exams or assessments).",12
+third_coder,REC_0277,actor,Districts and schools should establish formal agreements with AI vendors,9
+third_coder,REC_0277,process,A rigorous vetting process is essential before adopting AI tools.,9
+third_coder,REC_0286,P2,Students use AI support at the correct times and can cite it properly.,3
+third_coder,REC_0286,P4,Educators can clarify for students what levels of AI support can be used for different assignments.,3
+third_coder,REC_0286,P5,Ensure inputs into publicfacing AI tools are free from personal identifiable information (PII).,4
+third_coder,REC_0286,P6,Ensure students are using AI tools approved for their age range.,4
+third_coder,REC_0286,P8,Educators can model how to monitor output from AI tools,3
+third_coder,REC_0286,M2,Ensure compliance with FERPA/COPPA before using AI with students.,4
+third_coder,REC_0286,M4,Properly cite AI usage when writing or creating,1
+third_coder,REC_0286,M5,Ensure inputs into publicfacing AI tools are free from personal identifiable information (PII).,4
+third_coder,REC_0286,M6,Ensure students are using AI tools approved for their age range.,4
+third_coder,REC_0286,M7,Educators can clarify for students what levels of AI support can be used for different assignments.,3
+third_coder,REC_0286,M8,Teaching AI literacy is imperative to developing empowered learners and citizens.,1
+third_coder,REC_0286,R3,Students can understand how data is used to train AI and how that can lead to biased results.,3
+third_coder,REC_0286,actor,Educators can clarify for students what levels of AI support can be used for different assignments.,3
+third_coder,REC_0308,P2,"teachers should explain how AI systems work, the data they use, and the decisions they make",2
+third_coder,REC_0308,P3,"Promoting inclusivity means ensuring that AI tools are accessible to all students, regardless of background or ability.",2
+third_coder,REC_0308,P4,Teachers should evaluate the quality of potential AI tools and their applicability to the CTE program career development goals prior to incorporating their use.,4
+third_coder,REC_0308,P5,"AI systems often rely on large datasets, which can include sensitive student information such as academic records, personal identifiers, and behavioral data.",1
+third_coder,REC_0308,P6,"By emphasizing genuine skill development and ethical AI use, teachers can foster a culture of integrity",3
+third_coder,REC_0308,M1,incorporating AI ethics into classroom rules helps students understand the moral implications of AI use,3
+third_coder,REC_0308,M3,"Before purchasing or using software that may gather sensitive student data, consult with school district IT staff",2
+third_coder,REC_0308,M4,may include requirements for how AI use should be cited when utilized,3
+third_coder,REC_0308,M5,"strong encryption, maintaining up-to-date security protocols",1
+third_coder,REC_0308,M6,Teachers should implement cybersecurity measures to isolate AI systems from sensitive student data.,2
+third_coder,REC_0308,M7,Teachers could create specific guidelines for using AI tools to ensure students understand when and how these tools can assist with assignments,2
+third_coder,REC_0308,M8,Professional development is key to equipping CTE teachers with the skills needed to effectively integrate AI into their classrooms.,4
+third_coder,REC_0308,M9,Teachers should evaluate the quality of potential AI tools and their applicability to the CTE program career development goals prior to incorporating their use.,4
+third_coder,REC_0308,R2,many advanced AI tools that more closely simulate and support career pathway employment tasks come with paid or subscription-based services,4
+third_coder,REC_0308,R3,"AI systems often rely on large datasets, which can include sensitive student information such as academic records, personal identifiers, and behavioral data.",1
+third_coder,REC_0308,R4,Teachers need to be aware of the potential for algorithmic bias in AI tools,2
+third_coder,REC_0308,R6,"The reliability of AI detection tools can vary widely, so training and clear communication with students may produce better results than reliance on a detection system.",3
+third_coder,REC_0308,actor,Teachers should implement cybersecurity measures to isolate AI systems from sensitive student data.,2
+third_coder,REC_0308,process,"Before purchasing or using software that may gather sensitive student data, consult with school district IT staff",2
+third_coder,REC_0327,P3,"derive, from the district’s commitment to eliminating discrimination wherever possible, a principle that potential discrimination in AI-enabled technologies should be evaluated and controlled.",15
+third_coder,REC_0327,P4,"Participants: State or district superintendents (and their staffs), school principals, educators, IT directors, and information governance officers.",16
+third_coder,REC_0327,M1,The creation of a set of principles governing the adoption and use of AI in a district or school.,15
+third_coder,REC_0327,M3,the composition and structure of the internal team tasked with overseeing AI-related technology adoption and policy development.,14
+third_coder,REC_0327,M6,No AI-enabled diagnostic tool shall be adopted unless it can be demonstrated that the data used to train the tool are representative of the student population that will be assessed by the tool.,16
+third_coder,REC_0327,M8,"Enact the policies, providing as needed, training to those affected and building in monitoring and feedback mechanisms.",12
+third_coder,REC_0327,M9,No AI-enabled diagnostic tool shall be adopted unless it can be demonstrated that the data used to train the tool are representative of the student population that will be assessed by the tool.,16
+third_coder,REC_0327,M10,"Second, implement the policy along with an ongoing monitoring, assessment, and feedback mechanism.",17
+third_coder,REC_0327,M11,"Stakeholders in the integration of AI in schools, especially those at the state level, may wish to consider a “hub” along these lines to coordinate AI-focused normative efforts (standards and policies), both within state and nationally.",79
+third_coder,REC_0327,R1,"A baseline level of AI literacy among educators and other staff (and among parents) is both a precondition of effective policy implementation and, independent of policy, a means of identifying and containing AI-related risk.",58
+third_coder,REC_0327,R3,"finds that the new technologies being introduced to schools, both by teachers and students, have seriously undermined the comprehensiveness of his “data map,” raising new worries about data privacy, security, and integrity.",5
+third_coder,REC_0327,R4,"These regulatory changes, like the technological changes to which they are intended to respond, are rapid but also unevenly distributed; there are differences from one jurisdiction to the next",4
+third_coder,REC_0327,R5,A sparsity of evaluations means a sparsity of reliable evidence of effectiveness,32
+third_coder,REC_0327,R8,that mix becomes even more confusing when potential “extraterritorial” effects are taken into consideration.,4
+third_coder,REC_0327,actor,"Participants: State or district superintendents (and their staffs), school principals, educators, IT directors, and information governance officers.",16
+third_coder,REC_0327,process,"Second, implement the policy along with an ongoing monitoring, assessment, and feedback mechanism.",17
+third_coder,REC_0331,P1,"Therefore, centering human decision making in the use of AI tools is vital.",4
+third_coder,REC_0331,P2,AI use policies should define to what extent genAI can be used and how students need to disclose the use of genAI based on the type of assignment.,4
+third_coder,REC_0331,P3,"special consideration should be applied for using genAI to support students experiencing poverty, multilingual learners, students with disabilities, and students identified as TAG.",3
+third_coder,REC_0331,P4,Develop accountability measures to ensure that the technology is implemented in appropriate ways that align with the educator professional development and community training provided.,14
+third_coder,REC_0331,P5,Staff and students must understand that any personally identifying information (PII) they enter into an AI tool becomes public knowledge.,4
+third_coder,REC_0331,P6,"Verifying a tools’ guardrails, including age range considerations, prior to student use is an essential practice.",3
+third_coder,REC_0331,P7,"Define when AI can or cannot be used on an assessment, ensuring that the assessment purpose (determining student knowledge and skills to inform instruction) is not lost",13
+third_coder,REC_0331,P8,"Part of AI literacy is helping staff and students understand this and develop practices to notice, call out, and react appropriately to biased outputs.",3
+third_coder,REC_0331,M1,"When considering principles to apply to AI guidance or policy, there is a mix of those which apply to educational technology in general and some that are unique to the use of AI tools.",3
+third_coder,REC_0331,M2,"Thus, schools must ensure AI tools facilitate exercising parents’ and eligible students’ FERPA rights, such as accessing and amending education records.",9
+third_coder,REC_0331,M3,Form an AI-focused committee: Forming an AI committee can help you both foster internal leadership as well as engage important partners within the community.,7
+third_coder,REC_0331,M4,AI use policies should define to what extent genAI can be used and how students need to disclose the use of genAI based on the type of assignment.,4
+third_coder,REC_0331,M5,Include protocols for reviewing a tool’s privacy policies and features prior to use.,9
+third_coder,REC_0331,M6,"Verifying a tools’ guardrails, including age range considerations, prior to student use is an essential practice.",3
+third_coder,REC_0331,M7,Consider how pedagogical practices might shift with the introduction of AI in the classroom and how these shifts may focus on assessment of process versus product,13
+third_coder,REC_0331,M8,"Provide training and support for educators, students, and families around the use of AI technologies, including how to use it effectively and responsibly and how to mitigate any potential negative impacts.",12
+third_coder,REC_0331,M9,"As some vendors are unaware of this Oregon-specific law, districts should inquire as to how vendors adhere to OSIPA.",9
+third_coder,REC_0331,M10,Plan to regularly monitor and evaluate the impacts of AI and adjust policy and implementation plans accordingly,14
+third_coder,REC_0331,R1,"Digital Design Divide: Inequitable access to time and support of professional learning for teachers, educators, and practitioners to build their professional capacity to design learning experiences for students using education technology.",2
+third_coder,REC_0331,R2,What are the equity implications of some students having access to tools with more or less advanced features based on whether their family can afford to purchase access?,11
+third_coder,REC_0331,R3,"AI systems trained on student data containing PII may reveal sensitive student information, making it difficult to comply with FERPA’s high de-identification standard.",9
+third_coder,REC_0331,R4,There is a natural tendency when using genAI tools to allow them to “do the thinking” as they seem to mimic human thought and performance.,4
+third_coder,REC_0331,R6,Student plagiarism is likely one of the most common ethical concerns with the use of AI.,4
+third_coder,REC_0331,R7,staff must be prepared to support the emotional needs of students who have experienced and been harmed by biased content.,3
+third_coder,REC_0331,R8,"AI systems trained on student data containing PII may reveal sensitive student information, making it difficult to comply with FERPA’s high de-identification standard.",9
+third_coder,REC_0331,actor,Form an AI-focused committee: Forming an AI committee can help you both foster internal leadership as well as engage important partners within the community.,7
+third_coder,REC_0331,process,Include protocols for reviewing a tool’s privacy policies and features prior to use.,9
+third_coder,REC_0332,P1,"Generative AI and any other AI or technology does not and cannot, replace a teacher or a counselor.",11
+third_coder,REC_0332,P3,All students should have access to genAI tools to ensure they have the opportunity to learn how to positively and expertly use it,5
+third_coder,REC_0332,P4,District leadership should work with legal counsel and law enforcement to address policy concerns and all potential incidents related to deepfakes and / or CSAM.,15
+third_coder,REC_0332,P5,Entering Personally Identifiable Information (PII) into any generative AI system should always be avoided.,9
+third_coder,REC_0332,P6,School district leaders can help staff and students alike by prioritizing the understanding of the risks posed by deepfakes and other synthetic media,14
+third_coder,REC_0332,P7,"At this time, we suggest that educators not use AI-based plagiarism detectors. Research has shown that they often incorrectly report that a student’s writing was generated by AI.",6
+third_coder,REC_0332,P8,"Talk with students about the potential biases of AI in addition to teaching strong research and digital literacy skills to ensure that if generative AI is used, it is done so with an understanding that it is a first step rather than a final step",6
+third_coder,REC_0332,P9,"as generative AI lacks cultural knowledge and experience, this can lead to misinterpretations of prompts given and answers that privilege a certain cultural perspective.",5
+third_coder,REC_0332,P10,"There is a growing need to raise awareness in our schools about the related potential dangers of misinformation, harassment, bullying",14
+third_coder,REC_0332,M1,creating and cultivating a digital learning ecosystem wherein equity is at the heart of the decision-making process is key,4
+third_coder,REC_0332,M2,it is essential to ensure that they are not in violation of COPPA or OSIPA.,8
+third_coder,REC_0332,M3,District leadership should work with legal counsel and law enforcement to address policy concerns and all potential incidents related to deepfakes and / or CSAM.,15
+third_coder,REC_0332,M5,All schools and districts engaging with genAI technologies (or any technology broadly) should regularly review the company’s usage and privacy policies,8
+third_coder,REC_0332,M6,"These efforts should include mechanisms for reporting such incidents, as mandated by ORS 339.356",14
+third_coder,REC_0332,M7,Rethink assignments and be clear on what standards/skills are being addressed.,6
+third_coder,REC_0332,M8,It is crucial for all school staff to be trained on the appropriate use of AI tools and the types of information that should never be entered into such systems.,9
+third_coder,REC_0332,M9,All schools and districts engaging with genAI technologies (or any technology broadly) should regularly review the company’s usage and privacy policies,8
+third_coder,REC_0332,M10,should regularly review the company’s usage and privacy policies to ensure that they are not in violation of COPPA or OSIPA.,8
+third_coder,REC_0332,R1,It is crucial for all school staff to be trained on the appropriate use of AI tools and the types of information that should never be entered into such systems.,9
+third_coder,REC_0332,R2,this might not be the case in the future as it is not uncommon for technology companies to create a paywall after initial success,7
+third_coder,REC_0332,R3,"Generative AI tools, while powerful in processing and generating content based on vast data sets, can retain or expose information in ways that might compromise privacy.",9
+third_coder,REC_0332,R6,A common concern from educators is that generative AI and other AI technologies will be used by students to write essays and complete assignments.,5
+third_coder,REC_0332,R7,as students (and adults) begin to build superficial quasi-relationships with chatbots rather than seeing them as tools.,9
+third_coder,REC_0332,R8,"there are not yet clear boundaries regarding how AI tools can use copyrighted materials to learn from, nor who owns content generated by AI tools.",5
+third_coder,REC_0332,R9,"Training advanced AI models requires substantial computational power, leading to increased electricity consumption and emissions.",4
+third_coder,REC_0332,R10,"Some examples include privileging certain language variations, showing racial and gender biases, having a United States-centric lens and providing only a limited perspective.",5
+third_coder,REC_0332,actor,District leadership should work with legal counsel and law enforcement to address policy concerns and all potential incidents related to deepfakes and / or CSAM.,15
+third_coder,REC_0332,process,"Ensuring district policies relating to harassment, intimidation, bullying and cyberbullying as required by ORS 339.356 include procedures and consequences relating to incidents involving deepfakes",15
+third_coder,REC_0332,remedy,"Teaching of how students are to report incidents of misuse, bullying and harassment to school staff",16
+third_coder,REC_0353,P1,AI cannot and should not ever replace human judgement.,2
+third_coder,REC_0353,P3,ensuring that algorithms are not based on inherent biases that lead to discriminatory outcomes,1
+third_coder,REC_0353,P4,"VDOE and SCHEV shall meet monthly with the SOE team to identify implementation hurdles, best practices, and areas of support needed from the field by the agencies to support implementation",3
+third_coder,REC_0353,P5,"ensuring the safeguarding of the privacy, security, and confidentiality of personally identifiable information",1
+third_coder,REC_0353,P6,AI is only allowed when its use has the potential to contribute positive good/improvement to the status quo.,1
+third_coder,REC_0353,P7,Design assignments and assessments that encourage critical thinking and original thought and human judgement (Faculty/Staff),4
+third_coder,REC_0353,M1,"A core purpose of education is the development of responsible, ethical, and engaged citizens.",2
+third_coder,REC_0353,M2,All integration of AI in education must be in accordance with the policy and IT standards that are set forth in the Executive Order and in other state and federal policies.,1
+third_coder,REC_0353,M3,VDOE and SCHEV shall meet monthly with the SOE team,3
+third_coder,REC_0353,M7,Clarify expectations for use of AI in assignments (Governing Boards),5
+third_coder,REC_0353,M8,educators need professional development from experts in order to feel comfortable using it.,2
+third_coder,REC_0353,M10,improve oversight of AI in education in the Commonwealth.,3
+third_coder,REC_0353,M11,VDOE and SCHEV shall meet monthly with the SOE team to identify implementation hurdles,3
+third_coder,REC_0353,R1,educators need professional development from experts in order to feel comfortable using it.,2
+third_coder,REC_0353,R6,"part of the integration of AI in education must be to teach about morality, ethics, honor, cheating, and how artificial intelligence can lead to perverse and destructive outcomes",2
+third_coder,REC_0353,actor,"VDOE and SCHEV shall meet monthly with the SOE team to identify implementation hurdles, best practices, and areas of support needed from the field by the agencies to support implementation",3
+third_coder,REC_0353,process,Create processes for tiers and rules at which approval is given for use of AI tools.,4
+third_coder,REC_0360,P1,"uses of AI should always start with human inquiry and always end with human reflection, human insight, and human empowerment.",2
+third_coder,REC_0360,P2,AI usage must be transparent and cited.,6
+third_coder,REC_0360,P3,Ensure all AI tools and software used in classrooms allow equal access and outputs are unbiased.,12
+third_coder,REC_0360,P4,"It is ultimately the teacher’s responsibility to determine the appropriate level of use of Artificial Intelligence in each classroom, and for each assignment or project.",10
+third_coder,REC_0360,P5,"Establish safeguards to make certain that student data collected, used, and stored is secure and with appropriate consent.",12
+third_coder,REC_0360,P6,Schools must ensure AI content filters align with CIPA protections against harmful content.,12
+third_coder,REC_0360,P8,"Don’t blindly trust the AI’s responses if the AI gives you a fact or a number. Remember, you will be responsible for the accuracy of the information you use in your work",11
+third_coder,REC_0360,P10,Social networks have for years served as platforms for civic engagement and AI has and will introduce new concerns that students need to be aware of as digital citizens.,14
+third_coder,REC_0360,M1,I will use AI tools responsibly and for educational purposes only.,11
+third_coder,REC_0360,M2,FERPA - AI systems must protect the privacy of student education records and comply with parental consent,12
+third_coder,REC_0360,M3,Any use of Artificial Intelligence which does not align with expectations outlined by a classroom instructor or,10
+third_coder,REC_0360,M4,Always remember to acknowledge when you’ve used AI in your work.,11
+third_coder,REC_0360,M5,Use of Artificial Intelligence with confidential student or staff personal information.,10
+third_coder,REC_0360,M6,Schools must ensure AI content filters align with CIPA protections against harmful content.,12
+third_coder,REC_0360,M7,AI assistance must be cited.,6
+third_coder,REC_0360,M8,LEAs need to provide training on and understanding of Gen AI for all educational stakeholders.,16
+third_coder,REC_0360,R1,LEAs need to provide training on and understanding of Gen AI for all educational stakeholders.,16
+third_coder,REC_0360,R2,Consider with intention that some students may not have access to digital resources outside of the classroom and assign work that aligns with equal access.,12
+third_coder,REC_0360,R3,"Together, parents and school communities should help kids understand how their data is collected and used by AI",12
+third_coder,REC_0360,R4,Don’t blindly trust the AI’s responses if the AI gives you a fact or a number.,11
+third_coder,REC_0360,R6,"Perhaps the prototypical example when it comes to concerns about plagiarism using AI tools, ELA educators are seeing firsthand the power of large language models.",14
+third_coder,REC_0360,R9,Recent studies have shown that making a single image with generative AI uses as much energy as fully charging a smart phone (MIT).,14
+third_coder,REC_0360,actor,"It is ultimately the teacher’s responsibility to determine the appropriate level of use of Artificial Intelligence in each classroom, and for each assignment or project.",10
+third_coder,REC_0360,process,"In the event that these guidelines are not followed, schools will be following their normal disciplinary procedures regarding disruptive or inappropriate behavior.",10
+third_coder,REC_0402,P1,"Candidates can, as part of the review process, request human intervention in the re-marking of their work.",17
+third_coder,REC_0402,P2,The use of AI should always be appropriately cited and referenced.,9
+third_coder,REC_0402,P3,any assessment generated by AI should be corrected to reflect the relevant contexts to avoid and eliminate bias,15
+third_coder,REC_0402,P4,Teachers and parents alike play a vital role in ensuring the integrity of the submissions of the candidates for the examinations.,16
+third_coder,REC_0402,P5,Personally Identifiable Information (PII) should not be put into any AI platform at any time.,12
+third_coder,REC_0402,P6,"it is imperative that AI is utilized in an ethical manner, not causing harm to self or another person or gaining an unfair advantage over others.",8
+third_coder,REC_0402,P7,protect the integrity of the examination process and ensure confidence in the certifications awarded.,6
+third_coder,REC_0402,P8,Assessments may now require candidates to evaluate the responses generated by AI to various task prompts.,14
+third_coder,REC_0402,P10,users will not manipulate the systems to promote misinformation and conspiracies.,8
+third_coder,REC_0402,M1,"AI should consistently be used ethically to complement learning and assessment, and in so doing should by no means cause harm or deceive others.",8
+third_coder,REC_0402,M3,"CXC®, through its representatives at the Ministries of Education or otherwise, should visit centres to audit the work of candidates",16
+third_coder,REC_0402,M4,candidates will provide the following information: The AI platform used; The content for which AI was used; The prompts given to the AI platform,9
+third_coder,REC_0402,M5,CXC® shall ensure to redact all personal candidate details from data sets that are subjected to AI platforms,12
+third_coder,REC_0402,M6,Individuals using AI platforms should ensure that they only use allowed AI platforms.,12
+third_coder,REC_0402,M7,assessments should increasingly include oral assessments whereby candidates are questioned on work done.,14
+third_coder,REC_0402,M8,Content and psychometric experts should be trained in the use of approved AI systems in item generation and review.,19
+third_coder,REC_0402,M9,CXC® will assess new submissions for consideration and inclusion on the approved list.,10
+third_coder,REC_0402,M10,these systems should be validated prior to use and frequently vetted by content and psychometric specialists,15
+third_coder,REC_0402,R3,AI platforms which mine data shared on the world wide web. The uncontrolled use of AI platforms can lead to the compromise of individuals,12
+third_coder,REC_0402,R5,given the tendency of AI systems to ‘hallucinate’,15
+third_coder,REC_0402,R6,"CXC® will validate candidates’ work during the moderation process, especially for plagiarism or inappropriate use of AI, for example, where candidates present AI generated content as their own work.",16
+third_coder,REC_0402,actor,"In line with CXC’s irregularity policy, where the inappropriate use of AI is suspected, teachers are expected to report to CXC®.",17
+third_coder,REC_0402,process,"CXC® will validate candidates’ work during the moderation process, especially for plagiarism or inappropriate use of AI",16
+third_coder,REC_0402,remedy,"Candidates can, as part of the review process, request human intervention in the re-marking of their work.",17
+third_coder,REC_0403,P1,teachers and school leaders retain control of decision making and remain accountable for decisions that are supported by the use of generative AI tools.,8
+third_coder,REC_0403,P2,school communities are appropriately informed when generative AI tools are used in ways that impact them.,7
+third_coder,REC_0403,P3,"generative AI tools are used in ways that enhance opportunities, and are inclusive, accessible, and equitable for people with disability and from diverse backgrounds.",8
+third_coder,REC_0403,P4,teachers and school leaders retain control of decision making and remain accountable for decisions that are supported by the use of generative AI tools.,8
+third_coder,REC_0403,P5,"avoid the unnecessary collection, limit the retention, prevent further distribution, and prohibit the sale of student data.",8
+third_coder,REC_0403,P6,generative AI tools are used in ways that do not harm the wellbeing and safety of any member of the school community.,7
+third_coder,REC_0403,P7,"work designed for students, including assessments, clearly outlines how generative AI tools should or should not be used and allows for a clear and unbiased evaluation of student ability.",7
+third_coder,REC_0403,P8,"schools engage students in learning about generative AI tools and how they work, including their potential limitations and biases",7
+third_coder,REC_0403,P9,"generative AI tools are used in ways that respect the cultural rights of various cultural groups, including Indigenous Cultural and Intellectual Property (ICIP) rights.",8
+third_coder,REC_0403,P10,"members of school communities that are impacted by generative AI tools are actively informed about, and have opportunities to question, the use or outputs of the tools",8
+third_coder,REC_0403,M1,"seeks to guide the responsible and ethical use of generative AI tools in ways that benefit students, schools and society.",4
+third_coder,REC_0403,M2,"when using generative AI tools, schools are aware of, and take measures to comply with, applicable copyright rights and obligations.",8
+third_coder,REC_0403,M3,teachers and school leaders retain control of decision making and remain accountable for decisions that are supported by the use of generative AI tools.,8
+third_coder,REC_0403,M4,"students are supported to use generative AI tools ethically in their schoolwork, including by ensuring appropriate attribution.",7
+third_coder,REC_0403,M5,"avoid the unnecessary collection, limit the retention, prevent further distribution, and prohibit the sale of student data.",8
+third_coder,REC_0403,M6,"Appropriate and proportionate risk management will require robust guidance and policy, which the Framework aims to support.",6
+third_coder,REC_0403,M7,"work designed for students, including assessments, clearly outlines how generative AI tools should or should not be used",7
+third_coder,REC_0403,M8,"schools engage students in learning about generative AI tools and how they work, including their potential limitations and biases",7
+third_coder,REC_0403,M9,vendors ensure that end users broadly understand the methods used by generative AI tools and their potential biases.,7
+third_coder,REC_0403,M10,"the impact of generative AI tools on school communities is actively and regularly monitored, and emerging risks and opportunities are identified and managed.",8
+third_coder,REC_0403,M11,The Framework will be reviewed by Education Ministers within 12 months of publication and every 12 months thereafter,6
+third_coder,REC_0403,R3,These consequences include the potential for errors and algorithmic bias in generative AI content; the misuse of personal or confidential information,6
+third_coder,REC_0403,R6,"the use of generative AI for inappropriate purposes, such as to discriminate against individuals or groups, or to undermine the integrity of student assessments.",6
+third_coder,REC_0403,actor,teachers and school leaders retain control of decision making and remain accountable for decisions that are supported by the use of generative AI tools.,8
+third_coder,REC_0403,process,"generative AI tools are tested before they are used, and reliably operate in accordance with their intended purpose.",8
+third_coder,REC_0403,remedy,"members of school communities that are impacted by generative AI tools are actively informed about, and have opportunities to question, the use or outputs of the tools and any decisions informed by the tools.",8
+third_coder,REC_0409,P2,Provisions to allow students to submit chats alongside their assessments if required will also be available. This ensures that the use of the AI tool is transparent and accountable,33
+third_coder,REC_0409,P3,"equity and access - when integrating gen AI technologies keep equity and diversity considerations front of mind, to support diverse student cohorts and not increase the digital divide",17
+third_coder,REC_0409,P4,It is each provider's responsibility to ensure they are effectively managing risks to their higher education operations.,16
+third_coder,REC_0409,P5,All students and staff at ISN will have accounts and have options to store and delete their data (including chats) in each account. ... All information stored will be treated in accordance with privacy laws,33
+third_coder,REC_0409,P6,"they also challenge the validity of traditional assessment approaches, posing a risk to the integrity of awards.",3
+third_coder,REC_0409,P7,"it is important for providers to review their current teaching and assessment practices and transform assessment regimes, to ensure students have demonstrated attainment of the learning outcomes",45
+third_coder,REC_0409,P8,"identify opportunities for critical engagement - beyond training in technical literacy, ensure students are investigating gen AI bias and unintended discrimination",29
+third_coder,REC_0409,M1,"Using this technology to enhance teaching and learning experiences, however, must be underpinned by responsible use principles that set clear boundaries.",34
+third_coder,REC_0409,M2,it is each provider's responsibility under the Higher Education Standards Framework (Threshold Standards) 2021 to ensure that risks to their higher education operations are being managed and mitigated effectively,64
+third_coder,REC_0409,M3,the name of the role or Chair of committee responsible for overall delivery of the action plan,10
+third_coder,REC_0409,M4,a modified check box for students to verify their appropriate use of AI for each assessment submitted has been implemented in our Learning Management System.,58
+third_coder,REC_0409,M5,have options to store and delete their data (including chats) in each account.,33
+third_coder,REC_0409,M6,Include a gen AI-specific item in the risk register. Conduct a risk assessment of all course offerings.,16
+third_coder,REC_0409,M7,Provide guidance for all teaching and learning staff on strategies to evaluate and enhance assessment security.,45
+third_coder,REC_0409,M8,"Provide access to a gen AI training module or other training resources, to increase staff capabilities as effective and ethical users.",34
+third_coder,REC_0409,M9,Arrange for an institutional licence/subscription for vetted and approved gen AI tools.,16
+third_coder,REC_0409,M10,"a process for monitoring progress - clearly articulate how, when and by whom progress will be monitored",10
+third_coder,REC_0409,R1,a lack of information or understanding can lead individuals to disregard the risks and opportunities associated with this new technology,27
+third_coder,REC_0409,R2,be mindful of the potential disadvantage this presents to students who cannot afford multiple gen AI subscriptions.,18
+third_coder,REC_0409,R3,"Periodically review guidance on institutional use of gen AI to ensure that staff and student safety, privacy and intellectual property risks are effectively mitigated.",28
+third_coder,REC_0409,R6,Be mindful of the risks of false positives and unintended bias associated with AI-detection tools and seek to mitigate these.,46
+third_coder,REC_0409,actor,the name of the role or Chair of committee responsible for overall delivery of the action plan,10
+third_coder,REC_0409,process,Have the institutional governing body review and endorse the gen AI action plan.,9
+third_coder,REC_0424,P1,"it is important that the professional judgement of teachers remains central when assessing and evaluating student progress, sequencing student learning tasks, or providing feedback on student work.",s7
+third_coder,REC_0424,P2,"ensure the use of generative AI tools is disclosed when tools have an impact on others – disclosure can be given to teachers, staff, students, parents and carers",s3
+third_coder,REC_0424,P3,schools must ensure that the tool can be implemented in an accessible and inclusive way.,s2
+third_coder,REC_0424,P4,communicate to all members of the school community their responsibilities and accountabilities when using generative AI tools,s7
+third_coder,REC_0424,P5,protect student data and privacy by restricting the uploading of personally identifiable information into generative AI tools or software that integrates generative AI tools,s1
+third_coder,REC_0424,P6,"Deep fakes can cause serious psychological harm in addition to spreading disinformation, and it is important that this issue is given weight in schools and handled with care.",s6
+third_coder,REC_0424,P7,Assessments such as diagnostic or high-stakes summative assessments are likely suited to approaches that prohibit or limit the use of generative AI tools.,s9
+third_coder,REC_0424,P8,which makes it essential that generative AI outputs are critically analysed and evaluated.,s5
+third_coder,REC_0424,P9,"which may result in the adoption of dominant ideas and remove more diverse views, creating ‘echo chambers’ and reinforcing biases.",s6
+third_coder,REC_0424,P10,"Generative AI tools can misrepresent information or allow others to do so, by making it easier to generate content that is untrue or harmful while seeming true or convincing.",s6
+third_coder,REC_0424,M2,"This includes meeting obligations under the Equal Opportunity Act 2010 (Vic), the Disability Discrimination Act 1992 (Cth) and the Disability Standards for Education 2005 (Cth)",s2
+third_coder,REC_0424,M3,establish processes for monitoring the use of generative AI tools.,s7
+third_coder,REC_0424,M4,"require that students cite any use of generative AI tools, including (where relevant) the prompts entered and the outputs provided",s9
+third_coder,REC_0424,M5,schools must obtain opt-in consent from parents and carers before using any generative AI tool that requires personal information beyond provision of a student’s school email address,s2
+third_coder,REC_0424,M6,"is accompanied by reasonable steps to identify, understand and appropriately manage risks.",s1
+third_coder,REC_0424,M7,"teachers are encouraged to clearly establish whether and how generative AI should be incorporated into any given assessment, based on its purpose and context.",s9
+third_coder,REC_0424,M8,"support teachers and staff to engage with professional learning regarding generative AI tools, how they work, the potential opportunities as well as limitations and biases",s5
+third_coder,REC_0424,M9,"schools must not implement digital tools that have been assessed as non-compliant, non-participating or high risk as part of the Safer Technologies 4 Schools (ST4S) program.",s1
+third_coder,REC_0424,M10,they are encouraged to establish processes to monitor how well these tools are implemented and how much they impact learning and wellbeing outcomes.,s7
+third_coder,REC_0424,R1,replace the unique voice and professional judgement of teachers and school leaders.,s1
+third_coder,REC_0424,R3,"some generative AI tools have the capacity to match data inputs with other information about individuals, which increases privacy risk through building individual data profiles",s4
+third_coder,REC_0424,R6,"students using generative AI tools to complete their schoolwork (for example, essays, presentations, images, music, and other assignments) and then presenting this work as their own without attribution",s10
+third_coder,REC_0424,R7,Deep fakes can cause serious psychological harm in addition to spreading disinformation,s6
+third_coder,REC_0424,R8,which can be seen as unreasonably intrusive and therefore a breach of privacy.,s4
+third_coder,REC_0424,R10,"which may result in the adoption of dominant ideas and remove more diverse views, creating ‘echo chambers’ and reinforcing biases.",s6
+third_coder,REC_0424,actor,take responsibility for decision making where generative AI tools are used,s7
+third_coder,REC_0424,process,"schools must not implement digital tools that have been assessed as non-compliant, non-participating or high risk as part of the Safer Technologies 4 Schools (ST4S) program.",s1
+third_coder,REC_0439,P2,students do not submit or use AI-generated work without acknowledgement that AI has been used in the creation of that work.,6
+third_coder,REC_0439,P3,"each student has access to all DECYP-approved generative AI systems and software, both within the school setting and when studying externally using DECYP-provided devices.",6
+third_coder,REC_0439,P4,"Ensure Principals are supported through policy, procedure and associated supporting resources related to the safe and appropriate use of DECYP-approved generative AI tools",3
+third_coder,REC_0439,P5,Sensitive or personally identifiable information must not be used as an input for any generative AI tool.,4
+third_coder,REC_0439,P6,This commitment extends to keeping young people safe when they utilise generative AI tools.,3
+third_coder,REC_0439,P8,"Staff must ensure the information generated using generative AI tools is: • factual, accurate and appropriate.",5
+third_coder,REC_0439,M1,"As an agency, generative AI tools should be used: • appropriately. • safely, responsibly and ethically. • in a fair, accessible and inclusive manner.",3
+third_coder,REC_0439,M2,"Generative AI must be used by staff in accordance with the State Service Code of Conduct, which is contained in section 9 of the State Service Act (2000).",4
+third_coder,REC_0439,M3,Maintain an accessible list of DECYP-approved generative AI technologies that align with the Australian Framework for Generative Artificial Intelligence in Schools.,3
+third_coder,REC_0439,M4,"Students must cite where generative AI has been used, in line with the DECYP Artificial Intelligence Referencing Guide.",6
+third_coder,REC_0439,M5,avoid unnecessary collection or processing of sensitive or personal information.,4
+third_coder,REC_0439,M6,The use of generative AI tools does not harm the wellbeing and safety of any member of the school community.,6
+third_coder,REC_0439,M7,this work must be accompanied by substantial personal input and utilise appropriate referencing and citation.,5
+third_coder,REC_0439,M8,"Before using generative AI tools, staff must have a clear understanding of generative AI, its capabilities and limitations.",5
+third_coder,REC_0439,M9,Any tools not listed on this site may not meet the standards required for use and are hence not endorsed for use in DECYP schools.,4
+third_coder,REC_0439,R6,"Cheating: students use generative AI tools, in an unauthorised way, to produce assessment responses and submit it as their own for academic gain.",6
+third_coder,REC_0439,actor,"Support the safe, appropriate and inclusive use of DECYP-approved generative AI tools in schools.",3
+third_coder,REC_0439,process,Before using generative AI tools staff must determine if: • the specific tool is listed as a DECYP-approved generative AI tool,5
+third_coder,REC_0507,P2,"Mandate transparency and disclosure of the use of AI systems, including through the publishing of public sector AI systems in a public register.",14
+third_coder,REC_0507,P3,that the gender digital divide and gender wage gap are not exacerbated,12
+third_coder,REC_0507,P4,with mechanisms for auditing and redress in cases of unwarranted outcomes,14
+third_coder,REC_0507,P5,protection of personal data and privacy in AI use must be assured through the establishment of robust data protection and privacy practices,11
+third_coder,REC_0507,P6,"Mandate the avoidance, addressing, prevention, and elimination of unwanted harms and vulnerabilities to attack throughout the life cycle of AI systems",14
+third_coder,REC_0507,P10,"regulatory guidelines to address the possible spread of disinformation, data privacy breaches and fake news",15
+third_coder,REC_0507,P11,prioritizing locally developed AI solutions over imported alternatives and considering the impact and influence on the market,18
+third_coder,REC_0507,M1,Implement globally recognized AI ethical guidelines to promote responsible AI development and use.,20
+third_coder,REC_0507,M2,Define a robust legal framework with clear penalties for non-compliance,14
+third_coder,REC_0507,M3,The AI Council will be the apex body responsible for providing strategic direction and overseeing the policy implementation process.,22
+third_coder,REC_0507,M4,"Mandate transparency and disclosure of the use of AI systems, including through the publishing of public sector AI systems in a public register.",14
+third_coder,REC_0507,M5,Implement multi-factor authentication and role-based access controls to secure access to AI systems.,15
+third_coder,REC_0507,M6,Mandate lifecycle evaluations and impact assessments of high-impact AI systems,14
+third_coder,REC_0507,M7,including necessary updates in curricula and evaluation methods to address educational risks,15
+third_coder,REC_0507,M8,"Introduce AI-focused programs in schools, colleges, and universities to address the gap in AI-related education.",11
+third_coder,REC_0507,M9,Develop a Ranking Management System (RMS) to evaluate AI solutions and assist users in selecting appropriate technologies.,17
+third_coder,REC_0507,M10,Conduct regular audits to ensure compliance with ethical and security standards and best practices.,14
+third_coder,REC_0507,M11,Facilitate collaboration across federal and provincial levels,22
+third_coder,REC_0507,M12,"Climate change mitigation by recognizing, protecting, and promoting environmental and ecosystem flourishing throughout the AI system lifecycle.",17
+third_coder,REC_0507,R1,Low awareness of AI applications.,25
+third_coder,REC_0507,R2,that the gender digital divide and gender wage gap are not exacerbated,12
+third_coder,REC_0507,R3,"AI Directorate shall provide regulatory guidelines to address the possible spread of disinformation, data privacy breaches and fake news",15
+third_coder,REC_0507,R4,ranging from cyber threats and data misuse to biases in decision-making and unintended consequences in high-stake applications,14
+third_coder,REC_0507,actor,The CoE-AI shall collaborate with the stakeholders to develop best-practice guidelines for the ethical use of generative AI in academia,15
+third_coder,REC_0507,process,Mandate lifecycle evaluations and impact assessments of high-impact AI systems,14
+third_coder,REC_0507,remedy,with mechanisms for auditing and redress in cases of unwarranted outcomes,14
+third_coder,REC_0512,P1,"teachers should embrace a ""human-centered"" approach to AI educational applications, promoting human well-being and sustainable development.",45
+third_coder,REC_0512,P2,Encourage participants to voluntarily disclose the process or steps in which AI tools were used.,44
+third_coder,REC_0512,P4,"To ensure that the users of generative AI take responsibility for the content it generates, promote higher-order learning, adhere to ethical standards, and avoid biases, teachers can collaborate with students to discuss and establish guidelines",44
+third_coder,REC_0512,P5,They should also protect personal data to avoid misuse when using generative AI.,32
+third_coder,REC_0512,P6,"Selecting digital tools, generative AI, learning resources, or digital learning platforms that meet teaching needs and are ageappropriate.",31
+third_coder,REC_0512,P8,"Students possess sufficient background knowledge and methods for discerning information sources to judge the accuracy of online information, identify biases",32
+third_coder,REC_0512,M1,"AI usage should protect human life, liberty, and personal safety rights.",45
+third_coder,REC_0512,M2,"Students should adhere to the Cyber Security Management Act, Copyright Act, and legal principles when using digital tools and generative AI.",32
+third_coder,REC_0512,M4,Clearly state in the competition guidelines whether and how Artificial Intelligence or generative AI can be used.,44
+third_coder,REC_0512,M6,Students can ask questions to generative AI to assist with their learning (paying attention to the issue of age-appropriate materials).,32
+third_coder,REC_0512,M7,Clearly state in the competition guidelines whether and how Artificial Intelligence or generative AI can be used.,44
+third_coder,REC_0512,M8,"Strengthening the digital and AI literacy of both teachers and students to foster critical thinking, innovative application, and ethical awareness",11
+third_coder,REC_0512,actor,teachers can collaborate with students to discuss and establish guidelines for using digital tools and generative AI in the classroom.,44
+third_coder,REC_0527,P4,A CHED CMO is also in order to direct the Technical Panels to embark on revisions on their respective PSGs to address GenAI developments.,26
+third_coder,REC_0527,P9,"there is a growing movement towards building AI systems that are more appropriate to regional contexts and are sensitive to local language, history, and culture.",30
+third_coder,REC_0527,M1,we recommend that policy templates around AI use be formulated and that these templates be made available to all HEIs as references.,27
+third_coder,REC_0527,M2,We propose that CMOs be issued with the following recommendations.,27
+third_coder,REC_0527,M3,It is recommended that a CHED Technical Working Group (TWG) in AI be convened with members from different disciplines,29
+third_coder,REC_0527,M7,"whether some portions of their respective programs may be delivered using alternative modalities, perhaps through independent or guided study with the aid of GenAI tools.",29
+third_coder,REC_0527,M8,we recommend that AI topics be incorporated in the General Education (GE) curriculum.,27
+third_coder,REC_0527,M11,"We recommend that House Bill 7983 (Senate of the Philippines, 2023) be fast-tracked and that a body directing all AI research that contributes to national development be established.",30
+third_coder,REC_0527,R1,"both educators and students have a limited understanding of the underlying technology behind these tools, often viewing these tools as black boxes.",21
+third_coder,REC_0527,R4,The DOST and DTI national roadmaps appear unrelated and uncoordinated but have overlaps concerning AI research projects and funding.,27
+third_coder,REC_0527,R5,"There is evidence that students who use these tools more tend to procrastinate, suffer from memory loss, and underperform academically",21
+third_coder,REC_0527,R6,"All studies identified academic integrity as a major concern, stemming from the ability of these tools to generate assigned work directly from the questions provided in an assignment.",20
+third_coder,REC_0527,R7,The study highlighted the need to support effective GenAI adoption while addressing its psychological demands on students.,20
+third_coder,REC_0527,R10,"Current GenAI tools have an inherent bias, and there is a growing movement towards building AI systems that are more appropriate to regional contexts",30
+third_coder,REC_0527,actor,a CHED Technical Working Group (TWG) in AI be convened with members from different disciplines to evaluate and consider Recommendations 1 through 3,29
+third_coder,REC_0534,P1,"AI should support, not replace, educators. Teachers remain responsible for pedagogical decisions.",8
+third_coder,REC_0534,P2,Parents and students must be informed when AI is used in the classroom.,11
+third_coder,REC_0534,P3,"Schools must prevent bias assessments or discrimination based on gender, ethnicity, or socioeconomic status.",9
+third_coder,REC_0534,P4,Teachers remain responsible for AI-assisted learning decisions.,10
+third_coder,REC_0534,P5,"Personal data must be collected with consent, securely stored, and used solely for educational purposes.",9
+third_coder,REC_0534,P6,students are aware of the specific risks posed by certain AI systems and are capable of safeguarding their own safety and that of others when interacting with AI.,22
+third_coder,REC_0534,P7,Final assessments must involve teacher judgment.,10
+third_coder,REC_0534,P8,Educators should encourage critical thinking by analyzing AI-generated content.,10
+third_coder,REC_0534,P9,"AI-generated content has the potential to erode indigenous knowledge, languages, and traditions.",38
+third_coder,REC_0534,P10,users have the right to request clear explanations from AI designers and providers about how AI tools function,22
+third_coder,REC_0534,P11,Preference should be given to locally developed AI solutions or those that can be culturally adapted.,9
+third_coder,REC_0534,M1,"The integration of AI in education must be guided by a set of foundational principles to ensure its ethical, responsible, and effective use.",8
+third_coder,REC_0534,M2,AI tools must comply with Lebanese data protection laws (Law No. 81/2018).,9
+third_coder,REC_0534,M3,CRDP and the Lebanese University should oversee AI curricula and teacher training,12
+third_coder,REC_0534,M4,Students must cite AI-generated content in their research.,11
+third_coder,REC_0534,M5,AI tools should minimize data collection and ensure secure storage.,11
+third_coder,REC_0534,M6,AI tools should undergo periodic ethical reviews.,12
+third_coder,REC_0534,M7,Schools should establish clear guidelines on the use of AI-assisted work.,11
+third_coder,REC_0534,M8,All teachers must complete AI training before implementing AI tools in the classroom.,12
+third_coder,REC_0534,M9,Participation in a national AI registry for vetted tools is recommended.,12
+third_coder,REC_0534,M10,Schools must track AI usage and gather feedback from educators and students.,12
+third_coder,REC_0534,M12,AI tools must consider their environmental impact,10
+third_coder,REC_0534,R1,Teacher Training: Many educators lack the knowledge or resources to teach AI effectively,17
+third_coder,REC_0534,R2,Equity and Access: Disparities in technology access can hinder equitable AI education,17
+third_coder,REC_0534,R3,"A key concern with AI is its heavy reliance on data mining, which raises serious privacy and ethical issues.",37
+third_coder,REC_0534,R4,AI models that generate responses that seem reliable may lack explainability and could carry hidden risks.,39
+third_coder,REC_0534,R5,"If used without thoughtful pedagogy, AI in education may hinder students’ intellectual growth by promoting passive consumption of information.",38
+third_coder,REC_0534,R6,AI detection tools should be used to prevent plagiarism and promote ethical research instead.,11
+third_coder,REC_0534,R9,The SAC Framework aims to raise awareness of how AI training harms the environment,18
+third_coder,REC_0534,R10,"AI-generated content has the potential to erode indigenous knowledge, languages, and traditions.",38
+third_coder,REC_0534,actor,CRDP and the Lebanese University should oversee AI curricula and teacher training,12
+third_coder,REC_0534,process,AI tools should undergo periodic ethical reviews.,12
+third_coder,REC_0569,P1,No AI technology should take precedence over a human.,4
+third_coder,REC_0569,P2,"the choice of AI tools must be transparent, justified and declared",4
+third_coder,REC_0569,P3,"AI technologies should be equally accessible to all participants in the study and education process, regardless of gender, race, socio-economic status",4
+third_coder,REC_0569,P4,"the responsibility for AI results, the risks associated with their submission and their management must be assumed by the person who submitted the results.",4
+third_coder,REC_0569,P5,"When using AI tools, personal and institutional data must be protected.",6
+third_coder,REC_0569,P6,"unwanted harm (safety risks) as well as vulnerability to cyber-attacks (security risks) should be avoided and addressed, prevented and remedied throughout the life cycle of AI systems.",4
+third_coder,REC_0569,P7,Institutions need to be able to assess learners’ actual learning outcomes and achievements.,6
+third_coder,REC_0569,P8,Researchers and students should not rely on the information provided by generative AI and should critically evaluate it.,7
+third_coder,REC_0569,P9,text results of a generative AI only reflect the most common and dominant attitudes at the time when its training data were generated,7
+third_coder,REC_0569,P10,only AI technologies that are compatible with democratic values and freedom of speech should be implemented,4
+third_coder,REC_0569,M1,generative AI and its results must be used in a manner consistent with academic ethics and without compromising the principles of academic integrity,4
+third_coder,REC_0569,M2,"should check that their use of generative AI tools does not violate any existing legal framework, including the European Union’s General Data Protection Regulation",5
+third_coder,REC_0569,M3,the institution’s research ethics compliance committee should assess the compliance of the AI tools planned to be used in the application with research ethics principles.,7
+third_coder,REC_0569,M4,"Institutions must ensure that, in the education and research process and in the presentation of results, the AI is clearly identified, referenced and/or cited",6
+third_coder,REC_0569,M5,Institutions should carry out screening of AI tools to ensure that the tools used are safe and compliant with the legislation of the European Union and the Republic of Lithuania.,6
+third_coder,REC_0569,M6,The risks of using AI in institutions must be assessed and managed.,6
+third_coder,REC_0569,M7,"Institutions should review and update, as necessary, the arrangements for organising the study process in the light of the study tasks and assessment aspects",6
+third_coder,REC_0569,M8,Institutions should develop the AI literacy of those involved in the study process and ensure that AI tools and their results are critically evaluated.,6
+third_coder,REC_0569,M9,The generative AI tools to be deployed must be subject to a preliminary verification.,6
+third_coder,REC_0569,M10,"This should include regular audits and evaluations, protection of user data, and automatic filtering of inappropriate content.",7
+third_coder,REC_0569,R2,"unequal access to AI systems can increase existing inequalities in access to technology and digital resources, which could exacerbate inequalities;",3
+third_coder,REC_0569,R3,"Representatives of the academic community need to be aware that any images they share online may be included in generative AI training data, may be manipulated and may be used unethically.",5
+third_coder,REC_0569,R4,"AI is advancing at a rapid pace, but its impact is not yet fully understood and regulation is inadequate",3
+third_coder,REC_0569,R5,There is also a debate on whether learning based solely on content generated by generative AI should be recognised as learning.,4
+third_coder,REC_0569,R6,Unethical use of AI results are treated as plagiarism or other breaches of academic integrity;,4
+third_coder,REC_0569,R7,"generative AI systems may have unknown psychological effects on learners and raise concerns about their cognitive development, emotional well-being and risks of manipulation;",3
+third_coder,REC_0569,R8,some generative AI models may contravene laws such as the European Union’s General Data Protection Regulation (2016),5
+third_coder,REC_0569,R10,text results of a generative AI only reflect the most common and dominant attitudes at the time when its training data were generated,7
+third_coder,REC_0569,actor,"the responsibility for AI results, the risks associated with their submission and their management must be assumed by the person who submitted the results.",4
+third_coder,REC_0569,process,"Before the use of generative AI tools, the soundness and reliability (validity) of the results the AI produces must be analysed by competent professionals",6
+third_coder,REC_0569,remedy,Individuals have the right to object to decisions about them being made in a fully automated manner;,4
+third_coder,REC_0571,P4,"The principal is responsible for ensuring that the above guidelines are well known, used and regularly updated.",3
+third_coder,REC_0571,P6,Ensure that the whole process is assessed and not just the end result.,2
+third_coder,REC_0571,P7,"since grading is an exercise of authority, it must be reliable and legally secure.",2
+third_coder,REC_0571,M3,"Each work/subject team decides whether assignments can be used as a basis for grading, and if so, how to ensure reliability.",3
+third_coder,REC_0571,M6,Teachers who want to use assignments as a basis for grading need to explain to the principal how to manage the risk of cheating.,3
+third_coder,REC_0571,M7,"Using, for example, mind maps, the final product can be written in a locked digital environment for a limited number of hours.",3
+third_coder,REC_0571,M8,Teachers who want to use AI in their teaching must first receive training from our ICT educator.,3
+third_coder,REC_0571,R6,"Since AI services were launched to the public at the end of 2022, AI can write essays and solve problems in no time.",1
+third_coder,REC_0571,actor,"The principal is responsible for ensuring that the above guidelines are well known, used and regularly updated.",3
+third_coder,REC_0571,process,Procedures for how the school handles cheating and the disciplinary measures to be taken when a student cheats are contained in the school's rules of behaviour.,3
+third_coder,REC_0576,P1,"some teachers may allow students to use AI tools for specific tasks. However, it's important for students to ask their teachers for permission and guidance before using AI tools in their work.",2
+third_coder,REC_0576,P2,Mentioning where they sourced information if they used AI tools for their schoolwork,2
+third_coder,REC_0576,P4,some teachers may allow students to use AI tools for specific tasks.,2
+third_coder,REC_0576,P8,"Thinking carefully about what they see online and understanding that AI can change pictures, videos, audio recordings, and words",2
+third_coder,REC_0576,M4,Mentioning where they sourced information if they used AI tools for their schoolwork,2
+third_coder,REC_0576,M7,"some teachers may allow students to use AI tools for specific tasks. However, it's important for students to ask their teachers for permission and guidance before using AI tools in their work.",2
+third_coder,REC_0576,M8,"Your child may learn about how digital tools work, how computers make decisions, and how issues like fairness, privacy, and ethics are part of staying safe online.",2
+third_coder,REC_0576,R3,"Privacy is important - and knowing how AI uses personal data, where it's kept, and who gets to see it is the best way to protect your privacy. Sometimes, AI can be biased, unfair, and inaccurate.",2
+third_coder,REC_0576,R6,Understanding that using other people's work without permission (plagiarism) is not okay,2
+third_coder,REC_0576,actor,"some teachers may allow students to use AI tools for specific tasks. However, it's important for students to ask their teachers for permission and guidance before using AI tools in their work.",2

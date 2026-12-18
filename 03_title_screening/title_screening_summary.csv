@@ -1,0 +1,13 @@
+﻿measure,value
+records screened,536
+screeners agreed,485
+percentage agreement,90.5
+Cohen's kappa,0.81
+"Cohen's kappa, 95% bootstrap CI",0.76-0.86
+disagreements ruled by the supervising,51
+disagreements included,35
+records excluded at title screening,266
+excluded: not English,86
+excluded: duplicate,75
+excluded: outside window,73
+excluded: out of scope,32

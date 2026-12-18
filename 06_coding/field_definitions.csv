@@ -1,0 +1,27 @@
+﻿field,value,definition
+type_code,REG,"Regulation, legislative act or bill, executive order, or Council Recommendation"
+type_code,POL,Official policy or national strategy issued as the issuer's own policy
+type_code,GEF,"Guidelines, ethical framework or advisory guidance"
+type_code,TLK,"Book, toolkit or handbook organized as a practical resource"
+type_code,REP,Report or analytical study
+type_code,WP,White paper or policy brief
+reg_status,binding,REG only: in force
+reg_status,non-binding,REG only: for example a Council Recommendation
+reg_status,proposed,REG only: a bill not enacted
+reg_status,n/a,Not a REG document
+sector_code,K12,"School education, including early childhood"
+sector_code,HE,"Higher education, including research in higher education"
+sector_code,K12+HE,The document addresses both school and higher education separately
+sector_code,Gen,"Cross-sector, or education in general without level-specific provisions"
+actor,Jan-00,"The document assigns responsibility for (generative) AI use, decisions or oversight in education to an identifiable actor: a named body, office, committee or post, or a defined role with stated duties. 0 when responsibility is collective or unassigned (""all stakeholders"", ""institutions should consider"")."
+process,Jan-00,"The document specifies a procedure through which AI use or decisions are approved, reviewed, monitored or audited (tool approval or vetting, a risk or impact assessment before adoption, a scheduled policy review, an incident-reporting route, a malpractice investigation procedure). A bare instruction to ""monitor"" or ""evaluate"", with no procedure, responsible party or timing, is 0."
+remedy,Jan-00,"The document gives people affected by AI decisions or harms (learners, families, staff) a route to challenge, appeal, complain or obtain redress (an appeal against a grade or misconduct finding involving AI, a complaints procedure, a right to human review). A general statement that harms ""should be addressed"" is 0."
+category boundary,P4 vs M3,"P4 is met by responsibility attributed to a named or namable actor, or by specified oversight, monitoring, remedy or grievance procedures. M3 needs the responsible body, committee or role to be named."
+category boundary,P11 vs M9,"Procurement procedures alone are M9. P11 needs reasoning about lock-in, concentration, interoperability, sovereign data control or public-interest procurement."
+category boundary,P2 vs M4; P5 vs M5; P6 vs M6,The principle is the stated value or requirement. The mechanism is the operational rule or procedure.
+eligibility_decision,include / exclude,"The coder's full-text screening decision; failed_criterion gives the criterion (incl1-incl5, excl1-excl6) for an exclusion, defined in decision_rules.csv"
+coder,first,First coder: Coded every full text independently
+coder,second,Second coder: Coded every full text independently
+coder,third_coder,Third coder (verification): Recoded a random sample blind to the others
+date_flag,1/0,Rule J1. 1 = the document was retained although the retrieved text shows a sign dated after December 2025 (for example a 'last updated' stamp on a web page); the flagged documents form a sensitivity group. 0 = no such sign.
+date_note,text,"For date_flag = 1: the post-window sign found in the coded copy, and whether the flag was set at adjudication or in the date audit of 5 December 2026."

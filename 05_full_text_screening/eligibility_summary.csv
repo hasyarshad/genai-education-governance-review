@@ -1,0 +1,9 @@
+﻿measure,value
+full texts screened,245
+coders agreed,224
+percentage agreement,91.4
+Cohen's kappa,0.81
+"Cohen's kappa, 95% bootstrap CI",0.72-0.88
+disagreements adjudicated,21
+included,164
+excluded,81

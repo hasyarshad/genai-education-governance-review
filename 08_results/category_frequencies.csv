@@ -1,0 +1,38 @@
+﻿field,name,documents,percentage
+P1,Human-centeredness,113,68.9
+P2,Transparency & explainability,117,71.3
+P3,Inclusivity & equity,114,69.5
+P4,Accountability & oversight,151,92.1
+P5,Privacy & data governance,120,73.2
+P6,"Safety, wellbeing & integrity",130,79.3
+P7,Assessment & credential trust,82,50
+P8,Knowledge integrity & MIL,123,75
+P9,Cultural heritage & authenticity,36,22
+P10,"Democracy, rule of law & freedom of expression",54,32.9
+P11,Competition & market integrity,39,23.8
+M1,Normative ethical articulation,118,72
+M2,Regulatory and legal controls,103,62.8
+M3,Institutional oversight and professional roles,124,75.6
+M4,Transparency and disclosure,94,57.3
+M5,Data protection,108,65.9
+M6,Risk and safeguarding,120,73.2
+M7,Pedagogical and assessment design,115,70.1
+M8,Capacity building and AI literacy,146,89
+M9,Procurement governance,91,55.5
+M10,Monitoring and audit,106,64.6
+M11,Policy coordination,19,11.6
+M12,Environmental sustainability measures,30,18.3
+R1,Digital skills and human capacity,96,58.5
+R2,Equity and access,102,62.2
+R3,Data privacy,139,84.8
+R4,Ethics and governance,103,62.8
+R5,Pedagogical quality,109,66.5
+R6,Academic integrity and authorship,114,69.5
+R7,Mental health,52,31.7
+R8,Legal compliance,65,39.6
+R9,Environmental sustainability,36,22
+R10,Cultural homogenization,34,20.7
+R11,Democratic and civic erosion,15,9.1
+actor,,149,90.9
+process,,129,78.7
+remedy,,34,20.7
