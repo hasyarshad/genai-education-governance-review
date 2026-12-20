@@ -9,8 +9,8 @@ reg_status,binding,REG only: in force
 reg_status,non-binding,REG only: for example a Council Recommendation
 reg_status,proposed,REG only: a bill not enacted
 reg_status,n/a,Not a REG document
-sector_code,K12,"School education, including early childhood"
-sector_code,HE,"Higher education, including research in higher education"
+sector_code,K12,"School education, including early childhood, and qualifications or further education below degree level (rule K18)"
+sector_code,HE,"Higher education at degree level, including research in higher education (rule K18)"
 sector_code,K12+HE,The document addresses both school and higher education separately
 sector_code,Gen,"Cross-sector, or education in general without level-specific provisions"
 actor,Jan-00,"The document assigns responsibility for (generative) AI use, decisions or oversight in education to an identifiable actor: a named body, office, committee or post, or a defined role with stated duties. 0 when responsibility is collective or unassigned (""all stakeholders"", ""institutions should consider"")."
